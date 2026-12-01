@@ -108,8 +108,8 @@ export default function HeroSection() {
             </span>
           </h1>
         </section>
-        <section className="flex flex-col gap-8 text-center font-urbanistr md:text-end lg:h-full lg:justify-end 2xl:gap-[52px] md:pb-20 2xl:pb-[105px] mix-blend-difference">
-          <div className="flex flex-col gap-3 lg:w-4/5 2xl:w-4/5 lg:ml-auto ">
+        <section className="flex flex-col gap-8 text-center font-urbanistr md:text-end lg:h-full lg:justify-end 2xl:gap-[52px] md:pb-20 2xl:pb-[105px] ">
+          <div className="flex flex-col gap-3 lg:w-4/5 2xl:w-4/5 lg:ml-auto mix-blend-difference">
             <p className="font-urbanistl text-base md:text-2xl">
               {hero.textone}{" "}
             </p>

@@ -11,7 +11,7 @@ export default function AgencyClients() {
       id="agencies"
       className=" min-h-screen pagpadding font-urbanistr flex flex-col lg:gap-10 text-wlite gap-8  xl:gap-8 2xl:gap-20 "
     >
-      <section className="flex flex-col gap-5 md:w-4/5">
+      <section className="flex flex-col gap-5 md:w-4/5 ">
         <h2 className="font-akira text-2xl leading-tight md:text-5xl">
           {agency.h2}
         </h2>
@@ -33,7 +33,7 @@ export default function AgencyClients() {
 
               <div className="space-y-2  ">
                 {agencyCase.need && (
-                  <p className=" leading-relaxed uppercase text-sm">
+                  <p className=" leading-relaxed uppercase text-graytext text-sm md:text-base  ">
                     {agencyCase.need}
                   </p>
                 )}

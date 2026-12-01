@@ -6,6 +6,7 @@ import ScrollTrigger from "gsap/dist/ScrollTrigger";
 import { usePathname, useRouter } from "next/navigation";
 import { useGSAP } from "@gsap/react";
 import { useEffect, useRef } from "react";
+import ProjectQuickNav from "./navigation/ProjectQuickNav";
 
 if (typeof window !== "undefined") {
   gsap.registerPlugin(ScrollTrigger, ScrollSmoother);
@@ -144,9 +145,12 @@ export default function SmoothWrapper({
   }, [router]);
 
   return (
-    <div id="smooth-wrapper">
-      <div id="smooth-content">{children}</div>
-    </div>
+    <>
+      {pathname.startsWith("/projects") && <ProjectQuickNav />}
+      <div id="smooth-wrapper">
+        <div id="smooth-content">{children}</div>
+      </div>
+    </>
   );
 }
 

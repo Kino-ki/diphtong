@@ -3,8 +3,8 @@ import CollabHero from "@/components/collabSections/CollabHero";
 import CollabProcedure from "@/components/collabSections/CollabProcedure";
 import FAQ from "@/components/collabSections/FAQ";
 import RisksComponent from "@/components/collabSections/RisksComponent";
-import Projects from "@/components/sectionshome/Projects";
-import ReachOutSection from "@/components/sectionshome/ReachOutSection";
+import Projects from "@/components/homeSections/Projects";
+import ReachOutSection from "@/components/homeSections/ReachOutSection";
 
 export default function CollabPage() {
   return (

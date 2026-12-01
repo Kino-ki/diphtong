@@ -65,7 +65,7 @@ export default function MobileNav() {
             type="button"
             className="absolute top-5 right-5"
           >
-            <Image src={cross} alt="cross" width={20} />
+            <Image src={cross} alt="cross" width={25} />
           </button>
 
           <div className=" h-full flex flex-col justify-center gap-32 px-5">
@@ -76,7 +76,7 @@ export default function MobileNav() {
                 </li>
               ))}
             </ul>
-            <div className="flex justify-start ">
+            <div className="flex justify-start  md:px-12">
               <LangButton />
             </div>
           </div>

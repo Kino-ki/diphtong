@@ -7,8 +7,7 @@ import { scrollToHashOnLoad } from "@/components/HelperFunctions";
 import Analogizing from "@/components/projectSection/analogizing";
 import BeancesProject from "@/components/projectSection/beances";
 import Esther from "@/components/projectSection/esther";
-import CollabProjects from "@/components/projectSection/CollabProjects";
-import UpcomingProjects from "@/components/projectSection/UpcomingProjects";
+
 import Plt from "@/components/projectSection/plt";
 import Ccl from "@/components/projectSection/ccl";
 
@@ -30,26 +29,28 @@ export default function ProjectsPage() {
     <div className="flex flex-col bg-diphblack ">
       {/*  --------------------------------PLT----------------------------- */}
 
-      <section data-speed="1" className=" outer relative h-[110svh]   ">
-        <div data-speed="0.5" className="h-full inner">
+      <section id="plt" data-speed="1" className=" outer relative   ">
+        <div data-speed="1" className="h-full inner">
           <Plt />
         </div>
       </section>
       {/*  --------------------------------CCL----------------------------- */}
 
       <section
+        id="ccl"
         data-speed="1"
-        className=" outer relative h-[110svh] overflow-hidden "
+        className="outer relative overflow-hidden"
       >
-        <div data-speed="0.5" className="h-full inner">
+        <div data-speed="1" className="h-full inner">
           <Ccl />
         </div>
       </section>
       {/*  --------------------------------ANALOG----------------------------- */}
 
       <section
+        id="analogizing"
         data-speed="1"
-        className=" outer relative h-[120svh] overflow-hidden  "
+        className=" outer relative h-[120svh] overflow-hidden pt-[10svh] -mb-[10svh] "
       >
         <div data-speed="0.5" className="h-full  inner">
           <Analogizing />
@@ -59,7 +60,7 @@ export default function ProjectsPage() {
       <section
         id="beances"
         data-speed="1"
-        className="outer relative h-[120svh] bg-beancesprojmobile overflow-hidden"
+        className="outer relative h-[120svh] bg-beancesprojmobile overflow-hidden pt-[10svh] -mb-[10svh] lg:pt-0 lg:-mb-0"
       >
         <div data-speed="0.5" className="inner h-full">
           <BeancesProject />
@@ -69,7 +70,7 @@ export default function ProjectsPage() {
       {/* ------------------------esther ----------------------------------- */}
       <section
         id="esther_portfolio"
-        className=" outer h-[120svh] overflow-hidden bg-auto lg:bg-black "
+        className=" outer h-[120svh] overflow-hidden bg-auto lg:bg-black pt-[10svh] -mb-[10svh]  lg:pt-0 lg:-mb-0"
         data-speed="1"
       >
         <div data-speed="0.5" className=" h-full inner">

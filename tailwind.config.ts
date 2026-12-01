@@ -26,6 +26,7 @@ export default {
         orange: "#f3701e",
       },
       backgroundImage: {
+        cclprojbg: "url(/images/projectsPage/cclbg.svg)",
         homebrush: "url(/images/backgrounds/homebrush.png) ",
         collabbrush: "url(/images/backgrounds/collabHero.png) ",
         slideone: "url(/images/backgrounds/heroslideone.svg) ",

@@ -184,21 +184,21 @@ export const dictionaries = {
         steps: [
           {
             id: "01",
-            h3: "1. You send us the project brief",
+            h3: "You send us the project brief",
             outcome: "A clarified brief, with missing information identified.",
             content:
               "You introduce the project, the client context, and the materials available: designs, content, or instructions. We review the brief, identify missing information, and ask the questions we need answered.",
           },
           {
             id: "02",
-            h3: "2. We agree on the project framework",
+            h3: "We agree on the project framework",
             outcome: "Scope, budget, and timeline agreed before work begins.",
             content:
               "Together, we define the scope, deliverables, acceptance criteria, budget, and timeline. The agreed budget covers the defined scope.",
           },
           {
             id: "03",
-            h3: "3. We deliver the work and keep you updated",
+            h3: "We deliver the work and keep you updated",
             outcome:
               "Updates at the agreed cadence; approval before any additional work.",
             content:
@@ -206,7 +206,7 @@ export const dictionaries = {
           },
           {
             id: "04",
-            h3: "4. You approve; we hand over the work",
+            h3: "You approve; we hand over the work",
             outcome: "Deliverables checked and handed over to your agency.",
             content:
               "We complete the planned QA and fix items covered by the agreed scope. Each project stage includes two rounds of revisions. You approve the work before passing it to your client; we hand over the specified deliverables. For 30 days after launch, any fixes or adjustments related to the project are covered.",
@@ -251,20 +251,58 @@ export const dictionaries = {
     },
 
     projectsPage: {
+      quickNavigation: {
+        title: "Jump to a project",
+        withPleinLaTete: "With Plein la tête",
+        solo: "Solo projects",
+      },
       CclProject: {
         h1: "Chambre de commerce de Lotbinière",
         id: "ccl",
-        // subtitle: "Marketing Agency",
-        services: [" PLT x DIPHTOING", "Front-End Development"],
-        content: ["content to come"],
+        services: ["Plein La Tête x DIPHTOING"],
+        subtitle: "A website redesign developed with the Plein la tête team.",
+        content1:
+          "The Chambre de commerce de Lotbinière brings together businesses across the region. The redesign aimed to refresh its online presence, introduce new businesses, showcase its members, and encourage connections between local companies.",
+        content2:
+          "The website also features news, a blog, events, and photo archives. Its public-facing website runs on WordPress and Elementor, while Yapla handles memberships, member management, event registrations, and payments. Plein la tête led the design, copywriting, and SEO.",
+        content3: {
+          title: "Diphtong’s contribution",
+          items: [
+            "Integrated the designs across the full public-facing website using WordPress and Elementor.",
+            "Built a WordPress feature to create, edit, and remove events displayed on the site.",
+            "Contributed to selected Yapla features for memberships, events, and payments.",
+          ],
+        },
+        technologies: {
+          title: "Technologies",
+          items: ["WordPress", "Elementor", "Yapla"],
+        },
         href: "hhttps://cclotbiniere.com/",
       },
       PltProject: {
-        h1: "Plein la tête",
+        h1: "Plein la tête Collective",
         id: "plt",
-        subtitle: "Marketing Agency",
-        services: [" PLT x DIPHTOING", "full stack development"],
-        content: ["content to come"],
+        subtitle:
+          "A redesign of the existing Plein la tête website, developed with the collective’s team.",
+        services: [" Plein La Tête x DIPHTOING"],
+        content1:
+          "Plein la tête is a collective based in Lévis, bringing together expertise in marketing, communications, and web.",
+        content2:
+          "To grow its visibility in the region, the collective wanted to introduce its members, explain how they combine their expertise, and share the values that guide their work: co-creation, trust, and shared responsibility. The website also needed to make it easier for visitors to navigate and get in touch.",
+        content3: {
+          title: "Diphtong’s contribution",
+          items: [
+            "Built most of the site’s pages and selected homepage sections, contributing to both front-end and back-end development.",
+            "Implemented smooth scrolling, scroll-triggered animations, and hover and click micro-interactions with GSAP.",
+            "Developed the projects filter and contact form.",
+            "Improved the site’s performance.",
+            "Provided technical guidance and support to the team.",
+          ],
+        },
+        technologies: {
+          title: "Technologies",
+          items: ["SvelteKit", "Sanity CMS", "GSAP"],
+        },
         href: "https://pleinlatete.ca/",
       },
       AnalogProject: {
@@ -277,7 +315,7 @@ export const dictionaries = {
           { bold: "multidisciplinary artist based in Montreal. " },
           "Their practice spans writing, translation, photography, collage, and sculpture.",
           {
-            br: "I designed a minimalist website offering ",
+            br: "We designed a minimalist website offering ",
           },
           { bold: "an elegant and fluid experience," },
           " with smooth animations, no visual noise, and a layout inspired by contemporary art galleries. ",
@@ -288,7 +326,7 @@ export const dictionaries = {
         href: "https://www.analogizing.art/home",
       },
       beancesProject: {
-        h1: "béances éditions",
+        h1: "Béances éditions",
         id: "beances_editions",
         subtitle: "QUEER ZINES EDITIONS",
         services: [" web design ", "full stack development"],
@@ -296,7 +334,7 @@ export const dictionaries = {
           "Béances Éditions is a Montreal-based publishing house amplifying ",
           { bold: "lesbo-queer, lesbian, and trans voices " },
           "rarely heard in the Francophone world. Their mission: to reclaim space, pleasure, and time for stories that inspire, challenge, and resist erasure.",
-          { br: "I designed a bold, characterful website that echoes " },
+          { br: "We designed a bold, characterful website that echoes " },
           { bold: " feminist punk and grunge aesthetics: " },
           "vibrant colors, stencil-style visuals, and unapologetic energy. The result is a platform that feels both rebellious and accessible, staying true to Béances’ vision of literature as a space for liberation and collective expression.",
         ],
@@ -304,14 +342,14 @@ export const dictionaries = {
       },
 
       estherProject: {
-        h1: "esther lhuillery",
+        h1: "Esther Lhuillery",
         id: "esther_portfolio",
         subtitle: "video editor",
         span: "portfolio",
         services: [" web design ", "full stack development"],
         content: [
           "Esther Lhuillery is a Montreal-based video editor specializing in movie trailers. Her work blends precision and emotion, capturing the essence of each film in just a few minutes. ",
-          { br: "I designed a " },
+          { br: "We designed a " },
           { bold: "minimalist one-page website " },
           "that mirrors the atmosphere of a dark cinema room : elegant, and focused entirely on the moving image. ",
           {
@@ -444,7 +482,7 @@ export const dictionaries = {
             title: "Chambre de Commerce de Lotbinière",
             serv: ["Projet collaboratif", "Développement front-end"],
             imageSrc: "/images/projserv/ccl.png",
-            hash: "collaborations",
+            hash: "ccl",
             stack: ["Wordpress", "Elementor", "Yapla"],
           },
           {
@@ -452,7 +490,7 @@ export const dictionaries = {
             title: "Plein la tête studio éclaté",
             serv: ["Projet collaboratif", "Développement full stack"],
             imageSrc: "/images/projserv/plt.png",
-            hash: "collaborations",
+            hash: "plt",
             stack: ["SvelteKit", "Sanity", "GSAP"],
           },
           {
@@ -584,21 +622,21 @@ export const dictionaries = {
         steps: [
           {
             id: "01",
-            h3: "1. Vous nous transmettez le dossier",
+            h3: "Vous nous transmettez le dossier",
             outcome: "Dossier clarifié, éléments manquants identifiés.",
             content:
               "Vous nous présentez le mandat, le contexte client et les éléments disponibles : maquettes, contenus ou directives. Nous examinons le dossier, relevons les informations manquantes et vous posons les questions nécessaires.",
           },
           {
             id: "02",
-            h3: "2. Nous convenons du cadre",
+            h3: "Nous convenons du cadre",
             outcome: "Périmètre, budget et échéancier validés avant démarrage.",
             content:
               "Nous définissons ensemble le périmètre, les livrables, les critères de validation, le budget et l’échéancier. Le budget convenu couvre le périmètre défini.",
           },
           {
             id: "03",
-            h3: "3. Nous réalisons le mandat et faisons le point",
+            h3: "Nous réalisons le mandat et faisons le point",
             outcome:
               "Suivi à la fréquence convenue, changements approuvés avant travaux supplémentaires.",
             content:
@@ -606,7 +644,7 @@ export const dictionaries = {
           },
           {
             id: "04",
-            h3: "4. Vous validez, nous remettons le travail",
+            h3: "Vous validez, nous remettons le travail",
             outcome: "Livrables vérifiés et remis à votre agence.",
             content:
               "Nous effectuons le QA prévu et corrigeons les éléments couverts par le périmètre convenu. Chaque étape du projet comprend deux rondes de révision. Vous validez le travail avant qu’il soit transmis à votre client; nous vous remettons les livrables prévus. Toute demande de correctif ou d’ajustement liée au mandat est couverte pendant les 30 jours suivant la mise en ligne.",
@@ -652,20 +690,58 @@ export const dictionaries = {
     },
 
     projectsPage: {
+      quickNavigation: {
+        title: "Aller à un projet",
+        withPleinLaTete: "Avec Plein la tête",
+        solo: "Projets solo",
+      },
       CclProject: {
         h1: "Chambre de commerce de Lotbinière",
         id: "ccl",
-        // subtitle: "Marketing Agency",
-        services: [" PLT x DIPHTOING", "Front-End Development"],
-        content: ["content to come"],
+        services: [" Plein La Tête x DIPHTOING"],
+        subtitle: "Une refonte web développée avec l’équipe de Plein la tête.",
+        content1:
+          "La Chambre de commerce de Lotbinière rassemble les entreprises de la région. La refonte visait à actualiser sa présence en ligne, à faire connaître les nouvelles entreprises, à mettre en valeur ses membres et à favoriser les mises en relation entre entreprises.",
+        content2:
+          "Le site présente aussi ses actualités, son blogue, ses événements et ses archives photo. La vitrine est réalisée avec WordPress et Elementor; Yapla prend en charge les adhésions, la gestion des membres, les inscriptions aux événements et les paiements. Plein la tête a pris en charge le design, la rédaction et le SEO.",
+        content3: {
+          title: "Contribution de Diphtong",
+          items: [
+            "Intégration des maquettes avec WordPress et Elementor pour l’ensemble du site vitrine.",
+            "Mise en place d’une fonctionnalité WordPress pour créer, modifier et supprimer les événements affichés sur le site.",
+            "Contribution à certaines fonctionnalités Yapla liées aux membres, aux événements et aux paiements.",
+          ],
+        },
+        technologies: {
+          title: "Technologies",
+          items: ["WordPress", "Elementor", "Yapla"],
+        },
         href: "hhttps://cclotbiniere.com/",
       },
       PltProject: {
-        h1: "Plein la tête",
+        h1: "Plein la tête Collectif",
         id: "plt",
-        subtitle: "Agence de marketing",
-        services: [" PLT x DIPHTOING ", "développement full stack"],
-        content: ["content to come"],
+        services: [" Plein La Tête x DIPHTOING "],
+        subtitle:
+          "Refonte web du site existant de Plein la tête, réalisée avec l’équipe du collectif.",
+        content1:
+          "Plein la tête est un collectif établi à Lévis qui réunit des expertises en marketing, communication et web.",
+        content2:
+          "Pour accroître sa visibilité dans la région, le collectif souhaitait présenter les personnes qui le composent, expliquer comment elles mettent leurs expertises en commun et faire connaître les valeurs qui guident leur travail : co-création, confiance et responsabilité partagée. Le site devait aussi faciliter la navigation et la prise de contact.",
+        content3: {
+          title: "Contribution de Diphtong",
+          items: [
+            "Développement de la majorité des pages et de quelques sections de la page d’accueil, avec une contribution front-end et back-end.",
+            "Mise en place du défilement fluide, d’animations au défilement et de micro-interactions au survol et au clic avec GSAP.",
+            "Développement du filtre des réalisations et du formulaire de contact.",
+            "Amélioration des performances du site.",
+            "Accompagnement et conseils techniques auprès de l’équipe.",
+          ],
+        },
+        technologies: {
+          title: "Technologies",
+          items: ["SvelteKit", "Sanity CMS", "GSAP"],
+        },
         href: "https://pleinlatete.ca/",
       },
       AnalogProject: {
@@ -678,7 +754,7 @@ export const dictionaries = {
           { bold: "artiste pluridisciplinaire basé·e à Montréal. " },
           "Sa pratique englobe l’écriture, la traduction, la photographie, le collage et la sculpture.",
           {
-            br: "J'ai conçu un site web minimaliste offrant ",
+            br: "Nous avons conçu un site web minimaliste offrant ",
           },
           { bold: "une expérience élégante et fluide," },
           " avec des animations douces, aucune distraction visuelle, et une mise en page inspirée des galeries d’art contemporain. ",
@@ -689,7 +765,7 @@ export const dictionaries = {
         href: "https://www.analogizing.art/home",
       },
       beancesProject: {
-        h1: "béances éditions",
+        h1: "Béances éditions",
         id: "beances_editions",
         subtitle: "QUEER ZINES EDITIONS",
         services: [" web design ", "développement full stack"],
@@ -698,7 +774,7 @@ export const dictionaries = {
           { bold: "des voix lesbo-queer, lesbiennes et trans " },
           "rarement entendues dans le monde francophone. Leur mission : réinvestir l’espace, le plaisir et le temps pour des récits qui inspirent, bousculent et résistent à l’effacement.",
           {
-            br: "J'ai conçu un site web qui fait écho aux ",
+            br: "Nous avons conçu un site web qui fait écho aux ",
           },
           { bold: "esthétiques féministes punk et grunge : " },
           "couleurs vibrantes, visuels inspirés du pochoir et énergie revendicatrice. Le résultat : une plateforme à la fois rebelle et accessible, fidèle à la vision de Béances, où la littérature devient un espace de libération et d’expression collective.",
@@ -706,14 +782,14 @@ export const dictionaries = {
         href: "https://www.beanceseditions.com/",
       },
       estherProject: {
-        h1: "esther lhuillery",
+        h1: "Esther Lhuillery",
         id: "esther_portfolio",
         subtitle: "video editor",
         span: "portfolio",
         services: [" web design ", "développement full stack"],
         content: [
           "Esther Lhuillery est une monteuse vidéo basée à Montréal, spécialisée dans les bandes-annonces de films. Son travail allie précision et émotion, capturant l’essence de chaque œuvre en quelques minutes seulement. ",
-          { br: "J'ai conçu un " },
+          { br: "Nous avons conçu un " },
           { bold: "site web minimaliste d’une seule page " },
           "qui évoque l’atmosphère d’une salle de cinéma sombre : élégant, et entièrement centré sur l’image en mouvement. ",
           {

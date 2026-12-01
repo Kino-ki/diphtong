@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "My Works | Diphtong Web",
+  title: "Projects | Diphtong Web",
   description:
     "I design and develop websites for artists and small businesses looking to combine aesthetics, performance, and brand clarity.",
   keywords: [
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "web design",
   ],
   openGraph: {
-    title: "My Works | Diphtong Web",
+    title: "Projects | Diphtong Web",
     description:
       "I design and develop websites for artists and small businesses looking to combine aesthetics, performance, and brand clarity.",
     url: "https://diphtong.ca/projects",

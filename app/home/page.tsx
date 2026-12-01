@@ -1,10 +1,10 @@
 "use client";
 
-import HeroSection from "@/components/sectionshome/HeroSection";
-import ReachOutSection from "@/components/sectionshome/ReachOutSection";
-import Projects from "@/components/sectionshome/Projects";
-import InterversionSect from "@/components/sectionshome/InterversionSect";
-import HowCollab from "@/components/sectionshome/HowCollab";
+import HeroSection from "@/components/homeSections/HeroSection";
+import ReachOutSection from "@/components/homeSections/ReachOutSection";
+import Projects from "@/components/homeSections/Projects";
+import InterversionSect from "@/components/homeSections/InterversionSect";
+import HowCollab from "@/components/homeSections/HowCollab";
 
 export default function HomePage() {
   return (

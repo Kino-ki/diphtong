@@ -27,11 +27,9 @@ export function LangButton() {
       className=" flex flex-col justify-center "
       onClick={handleLanguageChange}
     >
-      <div>
-        <p className="font-akira hover:text-graytext text-2xl lg:text-[1.1rem]/5 w-full h-full ">
-          {language === "EN" ? "FR" : "EN"}
-        </p>
-      </div>
+      <p className="font-menlor hover:text-diphblack hover:bg-wlite text-2xl lg:text-[1.1rem]/5 w-full h-full px-4 2xl:px-6 tracking-[0.25rem] ">
+        {language === "EN" ? "FR" : "EN"}
+      </p>
     </button>
   );
 }

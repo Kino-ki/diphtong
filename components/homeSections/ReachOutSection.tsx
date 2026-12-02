@@ -34,7 +34,7 @@ export default function ReachOutSection() {
           </div>
         </div>
         <div className="flex flex-col justify-center lg:w-1/2  ">
-          <div className="h-[80svh] lg:h-[70svh]">
+          <div className="min-h-[80svh] lg:h-[70svh]">
             <ContactForm lang={language} />
           </div>
         </div>

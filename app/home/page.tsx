@@ -12,7 +12,6 @@ export default function HomePage() {
       <div className="relative">
         <div className="">
           <HeroSection />
-          <div aria-hidden="true" className="h-[100svh] bg-wlite" />
           <InterversionSect />
           <div className="  z-10 relative lg:-mt-2 ">
             <Projects />

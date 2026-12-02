@@ -60,7 +60,7 @@ export default function ProjectQuickNav() {
     <div ref={navigationRef}>
       <aside
         aria-label={labels.title}
-        className="fixed left-1/2 top-16 z-50 w-[min(92vw,24rem)] -translate-x-1/2 md:left-0 md:top-1/2 md:w-8 md:translate-x-0 md:-translate-y-1/2 md:mix-blend-difference border py-2"
+        className="fixed bottom-4 left-1/2 z-50 w-[min(92vw,24rem)] -translate-x-1/2 md:bottom-auto md:left-0 md:top-1/2 md:w-8 md:translate-x-0 md:-translate-y-1/2 md:mix-blend-difference border py-2 bg-diphblack"
       >
         <div className="flex items-stretch gap-1 text-wlite md:flex-col md:gap-2">
           {groups.map((group) => {
@@ -89,7 +89,7 @@ export default function ProjectQuickNav() {
                 <ul
                   id={`project-quick-links-${group.key}-mobile`}
                   aria-hidden={!isExpanded}
-                  className={`${isExpanded ? "absolute" : "hidden"} ${mobileMenuAlignment} top-full z-10 mt-2 w-56 max-w-[min(88vw,20rem)] border border-wlite/20 bg-diphblack/95 p-2 text-left shadow-xl backdrop-blur-md md:hidden`}
+                  className={`${isExpanded ? "absolute" : "hidden"} ${mobileMenuAlignment} bottom-full z-10 mb-2 w-56 max-w-[min(88vw,20rem)] border border-wlite/20 bg-diphblack/95 p-2 text-left shadow-xl backdrop-blur-md md:hidden`}
                 >
                   {group.projects.map((project) => (
                     <li key={project.id}>

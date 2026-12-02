@@ -53,9 +53,9 @@ export const dictionaries = {
           },
           {
             id: "2",
-            title: "Plein la tête studio éclaté",
+            title: "Plein la tête Collective",
             serv: ["Agency collaboration", "Full-stack web development"],
-            imageSrc: "/images/projserv/plt.svg",
+            imageSrc: "/images/projserv/plt.png",
             hash: "plt",
             stack: ["SvelteKit", "Sanity", "GSAP"],
           },
@@ -253,7 +253,7 @@ export const dictionaries = {
     projectsPage: {
       quickNavigation: {
         title: "Jump to a project",
-        withPleinLaTete: "With Plein la tête",
+        withPleinLaTete: "Collabs",
         solo: "Solo projects",
       },
       CclProject: {
@@ -487,7 +487,7 @@ export const dictionaries = {
           },
           {
             id: "2",
-            title: "Plein la tête studio éclaté",
+            title: "Plein la tête Collectif",
             serv: ["Projet collaboratif", "Développement full stack"],
             imageSrc: "/images/projserv/plt.png",
             hash: "plt",
@@ -692,7 +692,7 @@ export const dictionaries = {
     projectsPage: {
       quickNavigation: {
         title: "Aller à un projet",
-        withPleinLaTete: "Avec Plein la tête",
+        withPleinLaTete: "Collaborations",
         solo: "Projets solo",
       },
       CclProject: {

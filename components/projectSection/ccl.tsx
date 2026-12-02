@@ -19,9 +19,7 @@ export default function Ccl() {
   const contributionItems = CclProject.content3.items;
   return (
     <div className="h-full bg-diphblack  ">
-      <section
-        className="lg:h-[100svh] font-urbanistr flex flex-col lg:flex-row text-wlite "
-      >
+      <section className="lg:h-[100svh] font-urbanistr flex flex-col lg:flex-row text-wlite ">
         <div className="flex flex-col justify-center gap-4 lg:justify-evenly lg:h-full lg:w-2/3 px-8 md:px-[32px] 2xl:px-[66px] mt-8 lg:mt-0 ">
           <div className="   flex justify-center lg:justify-start items-end md:items-center lg:h-auto  ">
             <div>
@@ -39,7 +37,7 @@ export default function Ccl() {
             </div>
           </div>
 
-          <div className="  pt-10 md:pt-0  ">
+          <div className="  py-10 md:pt-0  ">
             <div className="space-y-6 md:text-xl 2xl:text-2xl/10 lg:pb-12">
               <p>{CclProject.content1}</p>
               <p>{CclProject.content2}</p>

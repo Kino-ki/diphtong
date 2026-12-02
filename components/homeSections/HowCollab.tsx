@@ -32,8 +32,8 @@ export default function HowCollab() {
           </div>
         ))}
       </section>
-      <section className="flex flex-col md:items-start gap-8 md:gap-0 items-center md:flex-row md:justify-between mt-6 md:mt-0 ">
-        <p className="md:text-lg text-center md:text-start">
+      <section className="flex flex-col  gap-8 md:gap-0 items-center md:flex-row md:justify-between mt-6 md:mt-0 ">
+        <p className="text-sm md:text-lg text-center md:text-start ">
           {collab.closing}{" "}
         </p>
         <CtaBtn text={collab.button} href="/collaboration#steps" />

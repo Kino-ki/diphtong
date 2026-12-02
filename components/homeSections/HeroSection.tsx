@@ -14,64 +14,23 @@ export default function HeroSection() {
   const hero = dictionary.homepage.hero;
   const heroRef = useRef<HTMLDivElement | null>(null);
   const brushRef = useRef<HTMLImageElement | null>(null);
-  const contentRef = useRef<HTMLDivElement | null>(null);
 
   useGSAP(
     () => {
       const media = gsap.matchMedia();
 
       media.add("(prefers-reduced-motion: no-preference)", () => {
-        const transition = gsap.timeline({
+        gsap.to(brushRef.current, {
+          rotation: -180,
+          ease: "none",
           scrollTrigger: {
             trigger: heroRef.current,
             start: "top top",
-            end: () =>
-              `+=${heroRef.current?.offsetHeight ?? window.innerHeight}`,
+            end: "bottom top",
             scrub: 1,
-            pin: true,
-            pinSpacing: false,
-            anticipatePin: 1,
             invalidateOnRefresh: true,
           },
         });
-
-        transition.to(
-          brushRef.current,
-          {
-            rotation: -360,
-            scale: 8,
-            ease: "none",
-            duration: 1,
-          },
-          0,
-        );
-        transition.to(
-          contentRef.current,
-          {
-            autoAlpha: 0,
-            ease: "none",
-            duration: 0.16,
-          },
-          0,
-        );
-        transition.to(
-          heroRef.current,
-          {
-            backgroundColor: "#E5E5E5",
-            ease: "none",
-            duration: 0.12,
-          },
-          0.88,
-        );
-        transition.to(
-          brushRef.current,
-          {
-            autoAlpha: 0,
-            ease: "none",
-            duration: 0.05,
-          },
-          0.95,
-        );
       });
 
       return () => media.revert();
@@ -82,7 +41,7 @@ export default function HeroSection() {
   return (
     <div
       ref={heroRef}
-      className="relative z-10 isolate h-[100svh] overflow-hidden bg-diphblack"
+      className="relative z-10 isolate min-h-[100svh]  bg-diphblack  overflow-hidden"
     >
       <Image
         ref={brushRef}
@@ -92,15 +51,12 @@ export default function HeroSection() {
         alt=""
         aria-hidden="true"
         priority
-        className="pointer-events-none absolute right-0 top-0 z-0 w-[90vw] max-w-none origin-center will-change-transform md:w-[803px] lg:w-[35vw]"
+        className="pointer-events-none lg:-rotate-45 -rotate-[89deg] absolute -right-64 -top-16 md:right-64 md:-top-60 z-0 w-[120vw] max-w-none origin-center will-change-transform md:w-[803px] lg:-right-[12vw] lg:-top- lg:w-[48vw]"
       />
 
-      <div
-        ref={contentRef}
-        className="relative flex h-full flex-col justify-around px-8 md:px-[32px] lg:flex-row lg:justify-between 2xl:px-[66px] w-[100svw] "
-      >
-        <section className="flex flex-col justify-center mix-blend-difference">
-          <h1 className="w-fit text-center font-akira text-8xl md:text-start md:text-[160px] md:leading-[150px] 2xl:text-[200px] 2xl:leading-[200px]">
+      <div className="relative flex min-h-[100svh] flex-col justify-around px-8 md:px-[32px] lg:flex-row lg:justify-between 2xl:px-[66px] w-[100svw]   ">
+        <section className="flex flex-col justify-center ">
+          <h1 className="w-fit font-akira text-8xl mix-blend-difference text-start md:text-[160px] md:leading-[150px] 2xl:text-[200px] 2xl:leading-[200px]">
             Diph <br />
             tong
             <span className="ml-auto block w-1/2 text-end text-sm leading-none md:w-full md:text-lg 2xl:text-lg">
@@ -108,8 +64,8 @@ export default function HeroSection() {
             </span>
           </h1>
         </section>
-        <section className="flex flex-col gap-8 text-center font-urbanistr md:text-end lg:h-full lg:justify-end 2xl:gap-[52px] md:pb-20 2xl:pb-[105px] ">
-          <div className="flex flex-col gap-3 lg:w-4/5 2xl:w-4/5 lg:ml-auto mix-blend-difference">
+        <section className="flex flex-col gap-8 text-center font-urbanistr md:text-end lg:min-h-[100svh] lg:justify-end 2xl:gap-[52px] md:pb-20 2xl:pb-[105px]  ">
+          <div className="flex flex-col gap-3 lg:w-4/5 2xl:w-4/5 lg:ml-auto lg:bg-diphblack -mx-6 px-6">
             <p className="font-urbanistl text-base md:text-2xl">
               {hero.textone}{" "}
             </p>

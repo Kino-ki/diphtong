@@ -8,18 +8,9 @@ import { LangButton } from "../Buttons";
 
 export default function MobileNav() {
   const [isOpen, setIsOpen] = useState<boolean>(false);
-  const [scrollY, setScrollY] = useState(0);
   const pathname = usePathname();
   const { dictionary } = useLanguage();
   const { mobilenav } = dictionary;
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setScrollY(window.scrollY);
-    };
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, [pathname]);
 
   useEffect(() => {
     setIsOpen(false);
@@ -34,14 +25,9 @@ export default function MobileNav() {
 
   return (
     <div
-      className={`fixed lg:hidden  top-0 left-0  w-full z-50    ${
-        !isOpen
-          ? pathname.includes("/home") && scrollY < 200
-            ? "mix-blend-normal"
-            : "mix-blend-difference"
-          : ""
-      }
-  `}
+      className={`fixed top-0 left-0 z-50 w-full lg:hidden ${
+        !isOpen ? "mix-blend-difference" : ""
+      }`}
     >
       {!isOpen && (
         <nav

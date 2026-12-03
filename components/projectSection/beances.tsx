@@ -20,7 +20,7 @@ export default function BeancesProject() {
       // id="beances"
       className=" h-[110svh] bg-[#E5E5E5] flex flex-col lg:flex-row text-[#4c4c4c]  md:bg-cover md:bg-bgbeances"
     >
-      <div className="2xl:px-[7%]  lg:py-0 flex flex-col justify-center gap-4 lg:gap-12 2xl:gap-0 2xl:justify-evenly h-[70%] md:h-2/3 lg:h-full lg:w-2/3 p-5 md:p-12 2xl:p-20 pt-10 ">
+      <div className="  lg:py-0 flex flex-col justify-center gap-4 lg:gap-12 2xl:gap-0 2xl:justify-evenly h-[70%] md:h-2/3 lg:h-full lg:w-2/3 p-5 md:p-12 2xl:p-20 pt-10 ">
         <div>
           <Image
             src={beancestitle}
@@ -38,12 +38,14 @@ export default function BeancesProject() {
             <li key={i}>{s} </li>
           ))}
         </ul>
-        <p className=" font-urbanistr md:text-xl 2xl:text-2xl/10 md:tracking-widest text-pretty ">
-          {" "}
-          {beancesProject.content.map(renderContentItem)}
-        </p>
+        <div className=" pt-4 md:pt-20 lg:pt-2  ">
+          <p className=" font-urbanistr md:text-xl 2xl:text-2xl/10 md:tracking-widest text-pretty ">
+            {" "}
+            {beancesProject.content.map(renderContentItem)}
+          </p>
+        </div>
       </div>
-      <div className="bg-bgbeancesmauve lg:w-1/2 h-[30%] md:h-1/2 lg:h-full pt-10 md:pt-0 md:my-auto lg:mx-auto flex flex-col md:justify-center items-center bg-left bg-cover md:bg-auto 2xl:bg-cover">
+      <div className="bg-bgbeancesmauve lg:w-1/2 h-[30%] md:h-1/2 lg:h-full pt-1 md:pt-0 md:my-auto lg:mx-auto flex flex-col md:justify-center items-center bg-left bg-cover md:bg-auto 2xl:bg-cover">
         <div
           onMouseEnter={() => setIsHovered(true)}
           onMouseLeave={() => setIsHovered(false)}

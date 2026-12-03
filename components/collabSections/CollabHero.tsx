@@ -29,7 +29,7 @@ export default function CollabHero() {
             trigger: heroRef.current,
             start: "top top",
             end: "bottom top",
-            scrub: 1,
+            scrub: true,
             invalidateOnRefresh: true,
           },
         });

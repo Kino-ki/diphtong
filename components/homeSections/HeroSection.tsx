@@ -27,7 +27,7 @@ export default function HeroSection() {
             trigger: heroRef.current,
             start: "top top",
             end: "bottom top",
-            scrub: 1,
+            scrub: true,
             invalidateOnRefresh: true,
           },
         });
@@ -54,12 +54,12 @@ export default function HeroSection() {
         className="pointer-events-none lg:-rotate-45 -rotate-[89deg] absolute -right-64 -top-16 md:right-64 md:-top-60 z-0 w-[120vw] max-w-none origin-center will-change-transform md:w-[803px] lg:-right-[12vw] lg:-top- lg:w-[48vw]"
       />
 
-      <div className="relative flex min-h-[100svh] flex-col justify-around px-8 md:px-[32px] lg:flex-row lg:justify-between 2xl:px-[66px] w-[100svw]   ">
+      <div className="relative flex min-h-[100svh] flex-col justify-around px-4 md:px-[32px] lg:flex-row lg:justify-between 2xl:px-[66px] w-[100svw]   ">
         <section className="flex flex-col justify-center ">
-          <h1 className="w-fit font-akira text-8xl mix-blend-difference text-start md:text-[160px] md:leading-[150px] 2xl:text-[200px] 2xl:leading-[200px]">
+          <h1 className="w-fit font-akira text-8xl mix-blend-difference text-start  md:text-[160px] md:leading-[150px] 2xl:text-[200px] 2xl:leading-[200px] ">
             Diph <br />
             tong
-            <span className="ml-auto block w-1/2 text-end text-sm leading-none md:w-full md:text-lg 2xl:text-lg">
+            <span className="ml-auto block w-4/5 text-end text-sm leading-none md:w-full md:text-lg 2xl:text-lg">
               {hero.tagline}
             </span>
           </h1>

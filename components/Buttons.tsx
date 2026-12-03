@@ -23,14 +23,20 @@ export function CtaBtn({ text, href }: { text: string; href: string }) {
 export function LangButton() {
   const { language, handleLanguageChange } = useLanguage();
   return (
-    <button
-      className=" flex flex-col justify-center "
-      onClick={handleLanguageChange}
-    >
-      <p className="font-menlor hover:text-diphblack hover:bg-wlite text-2xl lg:text-[1.1rem]/5 w-full h-full px-4 2xl:px-6 tracking-[0.25rem] ">
-        {language === "EN" ? "FR" : "EN"}
+    <div className="flex items-center">
+      <p className="flex lg:hidden text-lg md:text-xl font font-menlor ">
+        Lang:&nbsp;
       </p>
-    </button>
+
+      <button
+        className=" flex flex-col justify-center "
+        onClick={handleLanguageChange}
+      >
+        <p className="font-menlor hover:text-diphblack hover:bg-wlite text-lg md:text-xl lg:text-[1.1rem]/5 w-full h-full lg:px-4 2xl:px-4 lg:tracking-[0.25rem] ">
+          {language === "EN" ? "FR" : "EN"}
+        </p>
+      </button>
+    </div>
   );
 }
 

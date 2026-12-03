@@ -42,7 +42,7 @@ export default function NavBar() {
             </a>
           </li>
         </ul>
-        <div className="flex flex-col justify-center ">
+        <div className="flex flex-col justify-center  ">
           <LangButton />
         </div>
       </div>

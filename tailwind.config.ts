@@ -38,7 +38,6 @@ export default {
         bgesther: "url(/images/projectsPage/bgWhite.jpg) ",
         bgbeancesmauve: "url(/images/projectsPage/beancesone.svg) ",
         bganalogf: "url(/images/projectsPage/analogf.svg) ",
-        beancesprojmobile: "url(/images/projectsPage/bgbeancesmobile.svg)",
         rectangleservices: "url(/images/backgrounds/homeservices.svg) ",
       },
     },

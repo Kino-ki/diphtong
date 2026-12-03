@@ -54,7 +54,7 @@ export default function MobileNav() {
             <Image src={cross} alt="cross" width={25} />
           </button>
 
-          <div className=" h-full flex flex-col justify-center gap-32 px-5">
+          <div className=" h-full flex flex-col justify-center gap-4 px-5">
             <ul className="flex flex-col text-start font-menlor text-2xl md:text-4xl pt-10 ">
               {mobilenav.map((item, i) => (
                 <li key={i} className=" py-4 md:py-8  uppercase   md:px-12">
@@ -62,7 +62,7 @@ export default function MobileNav() {
                 </li>
               ))}
             </ul>
-            <div className="flex justify-start  md:px-12">
+            <div className="flex justify-start md:text-4xl md:px-12">
               <LangButton />
             </div>
           </div>

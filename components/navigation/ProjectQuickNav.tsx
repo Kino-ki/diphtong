@@ -60,7 +60,7 @@ export default function ProjectQuickNav() {
     <div ref={navigationRef}>
       <aside
         aria-label={labels.title}
-        className="fixed bottom-4 left-1/2 z-50 w-[min(92vw,24rem)] -translate-x-1/2 md:bottom-auto md:left-0 md:top-1/2 md:w-8 md:translate-x-0 md:-translate-y-1/2 md:mix-blend-difference border py-2 bg-diphblack"
+        className="fixed bottom-4 left-1/2 z-30 w-[min(92vw,24rem)] -translate-x-1/2 md:bottom-auto md:left-0 md:top-1/2 md:w-8 md:translate-x-0 md:-translate-y-1/2 md:mix-blend-difference border py-2 bg-diphblack"
       >
         <div className="flex items-stretch gap-1 text-wlite md:flex-col md:gap-2">
           {groups.map((group) => {

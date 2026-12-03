@@ -14,11 +14,8 @@ export default function Esther() {
   const [isHovered, setIsHovered] = useState<boolean>(false);
 
   return (
-    <div
-      
-      className="h-full bg-diphblack  font-urbanistr flex flex-col lg:flex-row "
-    >
-      <div className="flex flex-col justify-center gap-4 lg:gap-16 2xl:gap-12 h-[70%] lg:h-full md:h-2/3  lg:w-2/3  p-5 md:p-12 2xl:p-20 pt-20">
+    <div className="min-h-[120svh] bg-diphblack  font-urbanistr flex flex-col lg:flex-row lg:pt-32 ">
+      <div className="flex flex-col justify-center gap-4 lg:gap-10 2xl:gap-12   h-[70%] lg:h-full md:h-2/3  lg:w-2/3  p-5 md:p-12 2xl:py-20 pt-20">
         <div className="  flex   lg:h-auto">
           <div className="flex  flex-col  md:px-5 lg:px-0 ">
             <h1 className="font-estherfont uppercase text-[#CFEB98] md:text-start text-[2.4rem] md:text-7xl lg:text-6xl 2xl:text-7xl ">
@@ -35,13 +32,13 @@ export default function Esther() {
             <li key={i}>{s} </li>
           ))}
         </ul>
-        <div className=" ">
+        <div className="  pt-4 md:pt-20 ">
           <p className="md:text-xl 2xl:text-2xl/10 ">
             {estherProject.content.map(renderContentItem)}
           </p>
         </div>
       </div>
-      <div className="  lg:w-[45%] 2xl:w-[44.5%] bg-bgesther bg-left-top bg-auto  h-[30%] md:h-1/2 lg:h-full my-auto  lg:mx-auto flex flex-col md:pt-0 pt-10 md:justify-center items-center">
+      <div className="  lg:w-[45%] 2xl:w-[44.5%] bg-bgesther bg-left-top bg-auto  h-[30svh] md:h-[40svh] lg:min-h-[120svh] my-auto  lg:mx-auto flex flex-col md:pt-0 pt-1 md:justify-center items-center">
         <div
           onMouseEnter={() => setIsHovered(true)}
           onMouseLeave={() => setIsHovered(false)}

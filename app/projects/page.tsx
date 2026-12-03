@@ -60,7 +60,7 @@ export default function ProjectsPage() {
       <section
         id="beances"
         data-speed="1"
-        className="outer relative min-h-[120svh] bg-beancesprojmobile overflow-hidden pt-[10svh] -mb-[10svh] lg:pt-0 lg:-mb-0"
+        className="outer relative min-h-[120svh]  overflow-hidden pt-[10svh] -mb-[10svh] lg:pt-0 lg:-mb-0"
       >
         <div data-speed="0.5" className="inner h-full">
           <BeancesProject />
@@ -70,10 +70,10 @@ export default function ProjectsPage() {
       {/* ------------------------esther ----------------------------------- */}
       <section
         id="esther_portfolio"
-        className=" outer min-h-[120svh] overflow-hidden bg-auto lg:bg-black pt-[10svh] -mb-[10svh]  lg:pt-0 lg:-mb-0"
+        className=" outer min-h-[120svh] overflow-hidden bg-auto lg:bg-black  md:pt-[10svh] -mb-[10svh] lg:pt-0 lg:-mb-0"
         data-speed="1"
       >
-        <div data-speed="0.5" className=" h-full inner">
+        <div data-speed="0.5" className=" min-h-[120svh] inner">
           <Esther />
         </div>
       </section>

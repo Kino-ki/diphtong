@@ -116,7 +116,8 @@ export default function Projects() {
                   src={work.imageSrc}
                   alt="image"
                   fill
-                  className="object-cover object-center pointer-events-none "
+                  sizes="(min-width: 1536px) 200px, 194px"
+                  className="object-cover object-center pointer-events-none w-auto h-auto "
                 />
               </div>
             )}

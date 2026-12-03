@@ -250,6 +250,150 @@ export const dictionaries = {
       adress: "2861 Ontario St E, Montréal (QC), H2K 1X6  (514) 265-6791",
     },
 
+    privacyPolicy: {
+      h1: "Privacy Policy",
+      lastUpdated: "Last updated: December 3, 2026",
+      sections: [
+        {
+          h2: "Person responsible for personal information",
+          paragraphs: [
+            "The diphtong.ca website is operated by diphtong.",
+            "Faiza Fehri, Founder, is responsible for the protection of personal information.",
+            "Address: 2861 Ontario Street East, Montréal, Québec H2K 1X6.",
+            [
+              "For questions or requests about your personal information, email ",
+              {
+                a: {
+                  txt: "faiza.fehri.dev@gmail.com",
+                  href: "mailto:faiza.fehri.dev@gmail.com",
+                },
+              },
+              ".",
+            ],
+          ],
+        },
+        {
+          h2: "Contact form",
+          paragraphs: [
+            "The contact form collects your name, email address, website if you choose to provide it, and the contents of your message.",
+            "We use this information to respond to your inquiry, prepare an estimate, and follow up commercially about that inquiry. Access to submitted messages is limited to Faiza Fehri.",
+            "Please do not include sensitive information that is not needed for your inquiry.",
+          ],
+        },
+        {
+          h2: "Booking through Calendly",
+          paragraphs: [
+            "If you open the Calendly popup and book a meeting, Calendly receives the information needed to arrange the booking, such as your name, email address, selected date, and any answers you provide in the booking form. The widget loads only after you click the booking button.",
+            [
+              "Information submitted through Calendly is also subject to ",
+              {
+                a: {
+                  txt: "Calendly’s Privacy Notice",
+                  href: "https://calendly.com/legal/privacy-notice",
+                },
+              },
+              ".",
+            ],
+          ],
+        },
+        {
+          h2: "Website statistics through Vercel Analytics",
+          paragraphs: [
+            "The website uses Vercel Analytics to understand how visitors use it. Data may include the time of a visit, the page viewed, the referring page, browser, device, and approximate location. Vercel says this tool does not use third-party cookies; it generates a hashed visitor session that is discarded after 24 hours.",
+            [
+              "Learn more in ",
+              {
+                a: {
+                  txt: "Vercel’s Analytics privacy documentation",
+                  href: "https://vercel.com/docs/analytics/privacy-policy",
+                },
+              },
+              ".",
+            ],
+          ],
+        },
+        {
+          h2: "Cookies and browser storage",
+          paragraphs: [
+            "The website uses local browser storage to remember your language choice and session storage to temporarily remember a scroll destination. These features do not use cookies set by diphtong.",
+            "Calendly may use cookies or local storage when its booking popup is opened. Its practices and cookie controls are described in its Privacy Notice.",
+          ],
+        },
+        {
+          h2: "Service providers and processing outside Québec",
+          paragraphs: [
+            "Contact form messages are sent to diphtong’s Gmail address. Google, Vercel, and Calendly may process some information outside Québec, including in the United States or other countries, depending on their services and infrastructure.",
+            [
+              "See the providers’ policies: ",
+              {
+                a: {
+                  txt: "Google Privacy Policy",
+                  href: "https://policies.google.com/privacy",
+                },
+              },
+              "; ",
+              {
+                a: {
+                  txt: "Vercel Analytics Privacy Policy",
+                  href: "https://vercel.com/docs/analytics/privacy-policy",
+                },
+              },
+              "; and ",
+              {
+                a: {
+                  txt: "Calendly Privacy Notice",
+                  href: "https://calendly.com/legal/privacy-notice",
+                },
+              },
+              ".",
+            ],
+          ],
+        },
+        {
+          h2: "Retention and destruction",
+          paragraphs: [
+            "Inquiries that do not lead to a contract are kept for 24 months after the last exchange, then deleted.",
+            "If an inquiry leads to a contract, related information may be kept in the client file for as long as needed to complete the work and meet applicable legal obligations.",
+          ],
+        },
+        {
+          h2: "Security measures",
+          paragraphs: [
+            "Access to submitted inquiries is limited to Faiza Fehri. Two-factor authentication is enabled on the email, hosting, and booking accounts. Service providers apply their own security measures to their services.",
+          ],
+        },
+        {
+          h2: "Your rights",
+          paragraphs: [
+            "You may request access to personal information held about you or ask to have it corrected. You may also withdraw your consent where processing is based on consent, or request deletion where permitted by applicable rules.",
+            [
+              "To exercise these rights, email ",
+              {
+                a: {
+                  txt: "faiza.fehri.dev@gmail.com",
+                  href: "mailto:faiza.fehri.dev@gmail.com",
+                },
+              },
+              ". You may also file a complaint with the ",
+              {
+                a: {
+                  txt: "Commission d’accès à l’information du Québec",
+                  href: "https://www.cai.gouv.qc.ca/",
+                },
+              },
+              ".",
+            ],
+          ],
+        },
+        {
+          h2: "Changes to this policy",
+          paragraphs: [
+            "This policy may be updated if diphtong’s practices change. The latest version will be published on the website.",
+          ],
+        },
+      ],
+    },
+
     projectsPage: {
       quickNavigation: {
         title: "Jump to a project",
@@ -394,33 +538,12 @@ export const dictionaries = {
       },
     },
     footer: {
-      services: {
-        h2: "Services",
-        servicearray: [
-          {
-            id: "dev",
-            h3: "Web Development",
-          },
-          {
-            id: "design",
-            h3: "Web Design",
-          },
-          {
-            id: "maintenance",
-            h3: "Maintenance",
-          },
-          {
-            id: "seo",
-            h3: "Content & SEO strategy",
-          },
-        ],
-      },
-      h22: "About",
-      about: "about me",
-      projects: "my work",
-      // sitemap: "sitemap",
-      contact: "contact me",
-      cta: ["let's talk about your next", { br: "project" }],
+      privacy : {
+        h2:"Privacy Policy",
+        href: "/privacypolicy"
+      } ,
+      rights : 'all rights reverved 2026'
+
     },
     navbar: {
       collab: "collboration",
@@ -689,6 +812,150 @@ export const dictionaries = {
       adress: "2861 Rue Ontario Est, Montréal (QC), H2K 1X6  (514) 265-6791",
     },
 
+    privacyPolicy: {
+      h1: "Politique de confidentialité",
+      lastUpdated: "Dernière mise à jour : 3 décembre 2026",
+      sections: [
+        {
+          h2: "Responsable de la protection des renseignements personnels",
+          paragraphs: [
+            "Le site diphtong.ca est exploité par diphtong.",
+            "Faiza Fehri, fondatrice, est responsable de la protection des renseignements personnels.",
+            "Adresse : 2861, rue Ontario Est, Montréal (Québec) H2K 1X6.",
+            [
+              "Pour toute question ou demande concernant vos renseignements personnels, écrivez à ",
+              {
+                a: {
+                  txt: "faiza.fehri.dev@gmail.com",
+                  href: "mailto:faiza.fehri.dev@gmail.com",
+                },
+              },
+              ".",
+            ],
+          ],
+        },
+        {
+          h2: "Formulaire de contact",
+          paragraphs: [
+            "Le formulaire de contact recueille votre nom, votre adresse courriel, votre site Web si vous choisissez de le fournir, ainsi que le contenu de votre message.",
+            "Ces renseignements servent à répondre à votre demande, à préparer une estimation et à assurer le suivi commercial lié à cette demande. L’accès aux messages reçus est limité à Faiza Fehri.",
+            "Merci de ne pas transmettre de renseignements sensibles qui ne sont pas nécessaires à votre demande.",
+          ],
+        },
+        {
+          h2: "Prise de rendez-vous avec Calendly",
+          paragraphs: [
+            "Si vous ouvrez la fenêtre Calendly et prenez rendez-vous, Calendly reçoit les renseignements nécessaires à la réservation, comme votre nom, votre adresse courriel, la date choisie et les réponses que vous fournissez dans le formulaire de réservation. Le widget se charge uniquement après votre clic sur le bouton de prise de rendez-vous.",
+            [
+              "Les renseignements fournis dans Calendly sont aussi soumis à la ",
+              {
+                a: {
+                  txt: "politique de confidentialité de Calendly",
+                  href: "https://calendly.com/legal/privacy-notice",
+                },
+              },
+              ".",
+            ],
+          ],
+        },
+        {
+          h2: "Statistiques du site avec Vercel Analytics",
+          paragraphs: [
+            "Le site utilise Vercel Analytics pour comprendre comment il est consulté. Les données peuvent inclure l’heure de la visite, la page consultée, la provenance de la visite, le navigateur, l’appareil et une localisation approximative. Vercel indique que cet outil n’utilise pas de cookies tiers; il génère plutôt une empreinte sous forme de hachage pour une session de visiteur, supprimée après 24 heures.",
+            [
+              "Pour en savoir plus, consultez la ",
+              {
+                a: {
+                  txt: "documentation de confidentialité de Vercel Analytics",
+                  href: "https://vercel.com/docs/analytics/privacy-policy",
+                },
+              },
+              ".",
+            ],
+          ],
+        },
+        {
+          h2: "Cookies et stockage dans le navigateur",
+          paragraphs: [
+            "Le site utilise le stockage local du navigateur pour mémoriser la langue choisie et le stockage de session pour conserver temporairement une destination de défilement. Ces fonctions n’utilisent pas de cookies déposés par diphtong.",
+            "Calendly peut utiliser des cookies ou le stockage local lorsque sa fenêtre de réservation est ouverte. Ses pratiques et ses options de gestion des cookies sont décrites dans sa politique de confidentialité.",
+          ],
+        },
+        {
+          h2: "Fournisseurs de services et traitement hors Québec",
+          paragraphs: [
+            "Les messages du formulaire sont transmis à l’adresse Gmail de diphtong. Google, Vercel et Calendly peuvent traiter certains renseignements à l’extérieur du Québec, notamment aux États-Unis ou dans d’autres pays, selon leurs services et leurs infrastructures.",
+            [
+              "Consultez les politiques des fournisseurs : ",
+              {
+                a: {
+                  txt: "politique de confidentialité de Google",
+                  href: "https://policies.google.com/privacy",
+                },
+              },
+              "; ",
+              {
+                a: {
+                  txt: "politique de confidentialité de Vercel Analytics",
+                  href: "https://vercel.com/docs/analytics/privacy-policy",
+                },
+              },
+              "; et ",
+              {
+                a: {
+                  txt: "politique de confidentialité de Calendly",
+                  href: "https://calendly.com/legal/privacy-notice",
+                },
+              },
+              ".",
+            ],
+          ],
+        },
+        {
+          h2: "Conservation et destruction",
+          paragraphs: [
+            "Les demandes qui ne donnent pas lieu à un mandat sont conservées pendant 24 mois après le dernier échange, puis supprimées.",
+            "Si une demande mène à un mandat, les renseignements associés peuvent être conservés dans le dossier client aussi longtemps que nécessaire pour réaliser le mandat et respecter les obligations légales applicables.",
+          ],
+        },
+        {
+          h2: "Mesures de sécurité",
+          paragraphs: [
+            "L’accès aux demandes reçues est limité à Faiza Fehri. L’authentification à deux facteurs est activée sur les comptes de courriel, d’hébergement et de réservation. Les fournisseurs de services appliquent leurs propres mesures de sécurité à leurs services.",
+          ],
+        },
+        {
+          h2: "Vos droits",
+          paragraphs: [
+            "Vous pouvez demander l’accès aux renseignements personnels détenus à votre sujet ou demander leur rectification. Vous pouvez aussi retirer votre consentement lorsque le traitement repose sur celui-ci, ou demander la suppression de renseignements lorsque les règles applicables le permettent.",
+            [
+              "Pour exercer ces droits, écrivez à ",
+              {
+                a: {
+                  txt: "faiza.fehri.dev@gmail.com",
+                  href: "mailto:faiza.fehri.dev@gmail.com",
+                },
+              },
+              ". Vous pouvez également déposer une plainte auprès de la ",
+              {
+                a: {
+                  txt: "Commission d’accès à l’information du Québec",
+                  href: "https://www.cai.gouv.qc.ca/",
+                },
+              },
+              ".",
+            ],
+          ],
+        },
+        {
+          h2: "Modifications à cette politique",
+          paragraphs: [
+            "Cette politique peut être mise à jour si les pratiques de diphtong changent. La version la plus récente sera publiée sur le site.",
+          ],
+        },
+      ],
+    },
+
     projectsPage: {
       quickNavigation: {
         title: "Aller à un projet",
@@ -833,34 +1100,12 @@ export const dictionaries = {
       },
     },
     footer: {
-      services: {
-        h2: "Services",
-        servicearray: [
-          {
-            id: "dev",
-            h3: "Développement web",
-          },
-          {
-            id: "design",
-            h3: "Design Web",
-          },
-          {
-            id: "maintenance",
-            h3: "Maintenance",
-          },
-          {
-            id: "seo",
-            h3: "Contenu & stratégie SEO",
-          },
-        ],
-      },
+      privacy : {
+        h2:"Politiques de confidentialité",
+        href: "/privacypolicy"
+      } ,
+      rights : 'tous droits réservés 2026'
 
-      h22: "À propos",
-      about: "qui suis-je?",
-      projects: "mes projets",
-      // sitemap: "sitemap",
-      contact: "me contacter",
-      cta: ["Discutons de votre prochain ", { br: "projet en ligne" }],
     },
     navbar: {
       collab: "collboration",

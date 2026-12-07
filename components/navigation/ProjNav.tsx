@@ -18,12 +18,11 @@ export default function ProjNav() {
   const [isHovered, setIsHovered] = useState<number | null>(null);
   const pathname = usePathname();
 
-  const projList = Object.values(projectsPage)
-    .filter((project) => project.h1 && project.id)
-    .map((project) => ({
-      h1: project.h1,
-      id: project.id,
-    }));
+  const projList = Object.values(projectsPage).flatMap((project) =>
+    "h1" in project && "id" in project
+      ? [{ h1: project.h1, id: project.id }]
+      : [],
+  );
 
   return (
     <div className="">

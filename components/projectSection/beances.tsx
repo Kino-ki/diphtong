@@ -25,9 +25,9 @@ export default function BeancesProject() {
           <Image
             src={beancestitle}
             width={600}
-            height={100}
+            height={115}
             alt="beances editions"
-            className="pointer-events-none"
+            className="pointer-events-none h-auto"
           />
           <h1 className="uppercase text-end md:text-2xl tracking-widest font-menlor">
             {beancesProject.subtitle}

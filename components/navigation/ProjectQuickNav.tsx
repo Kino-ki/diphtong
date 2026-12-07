@@ -57,7 +57,7 @@ export default function ProjectQuickNav() {
   }, [expandedGroup]);
 
   return (
-    <div ref={navigationRef}>
+    <div ref={navigationRef} className="font-menlor">
       <aside
         aria-label={labels.title}
         className="fixed bottom-4 left-1/2 z-30 w-[min(92vw,24rem)] -translate-x-1/2 md:bottom-auto md:left-0 md:top-1/2 md:w-8 md:translate-x-0 md:-translate-y-1/2 md:mix-blend-difference border py-2 bg-diphblack"

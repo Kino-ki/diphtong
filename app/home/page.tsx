@@ -10,7 +10,6 @@ export default function HomePage() {
   return (
     <div>
       <div className="relative">
-        <div className="">
           <HeroSection />
           <InterversionSect />
           <div className="  z-10 relative lg:-mt-2 ">
@@ -20,6 +19,5 @@ export default function HomePage() {
         </div>
         <ReachOutSection />
       </div>
-    </div>
   );
 }

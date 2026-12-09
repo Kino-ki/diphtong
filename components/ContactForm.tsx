@@ -164,6 +164,33 @@ export default function ContactForm({ lang }: ContactFormProps) {
           </div>
           <p className="lg:text-base text-xs">
             * {lang === "EN" ? "required" : "champ obligatoire"}{" "}
+            <p className="text-sm text-wlite/75">
+              {lang === "EN" ? (
+                <>
+                  By submitting this form, you acknowledge that you have read
+                  our{" "}
+                  <a
+                    className="underline hover:text-wlite"
+                    href="/privacypolicy"
+                  >
+                    Privacy Policy
+                  </a>
+                  .
+                </>
+              ) : (
+                <>
+                  En soumettant ce formulaire, vous reconnaissez avoir pris
+                  connaissance de notre{" "}
+                  <a
+                    className="underline hover:text-wlite"
+                    href="/politique-confidentialite"
+                  >
+                    politique de confidentialité
+                  </a>
+                  .
+                </>
+              )}
+            </p>
           </p>
         </div>
         <div className="mx-auto flex flex-col gap-5  pt-5 md:pt-0">

@@ -41,7 +41,7 @@ export default function HeroSection() {
   return (
     <div
       ref={heroRef}
-      className="relative z-10 isolate min-h-[100svh]  bg-diphblack  overflow-hidden"
+      className="relative z-10 isolate min-h-[100svh]  bg-diphblack "
     >
       <Image
         ref={brushRef}
@@ -50,6 +50,7 @@ export default function HeroSection() {
         height={846}
         alt=""
         aria-hidden="true"
+        data-speed="0.8"
         priority
         className="pointer-events-none lg:-rotate-45 -rotate-[89deg] absolute -right-64 -top-16 md:right-64 md:-top-60 z-0 w-[120vw] max-w-none origin-center will-change-transform md:w-[803px] lg:-right-[12vw] lg:-top- lg:w-[48vw]"
       />

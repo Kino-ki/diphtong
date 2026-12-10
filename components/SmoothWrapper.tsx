@@ -58,7 +58,7 @@ export default function SmoothWrapper({
         // iOS: sync scroll-driven transforms to a normalized scroll position so
         // parallax/scrub/pin animations stop jittering during momentum scroll,
         // and stabilize measurements against the address-bar show/hide resize.
-        normalizeScroll: true,
+        normalizeScroll: { allowNestedScroll: true },
         ignoreMobileResize: true,
       });
 

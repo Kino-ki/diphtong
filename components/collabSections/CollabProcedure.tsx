@@ -82,30 +82,33 @@ export default function CollabProcedure() {
     () => {
       const media = gsap.matchMedia();
 
-      media.add("(min-width: 768px)", () => {
-        const scene = sceneRef.current;
-        const viewport = viewportRef.current;
-        const track = trackRef.current;
-        if (!scene || !viewport || !track) return;
+      media.add(
+        "(min-width: 768px) and (hover: hover) and (pointer: fine)",
+        () => {
+          const scene = sceneRef.current;
+          const viewport = viewportRef.current;
+          const track = trackRef.current;
+          if (!scene || !viewport || !track) return;
 
-        const horizontalSpeed = 1.15;
-        const getDistance = () =>
-          Math.max(0, track.scrollWidth - viewport.clientWidth);
+          const horizontalSpeed = 1.15;
+          const getDistance = () =>
+            Math.max(0, track.scrollWidth - viewport.clientWidth);
 
-        gsap.to(track, {
-          x: () => -getDistance(),
-          ease: "power1.inOut",
-          scrollTrigger: {
-            trigger: scene,
-            start: "top 3%",
-            end: () => `+=${getDistance() / horizontalSpeed}`,
-            // markers: true,
-            pin: true,
-            scrub: 0.8,
-            invalidateOnRefresh: true,
-          },
-        });
-      });
+          gsap.to(track, {
+            x: () => -getDistance(),
+            ease: "power1.inOut",
+            scrollTrigger: {
+              trigger: scene,
+              start: "top 3%",
+              end: () => `+=${getDistance() / horizontalSpeed}`,
+              // markers: true,
+              pin: true,
+              scrub: 0.8,
+              invalidateOnRefresh: true,
+            },
+          });
+        },
+      );
 
       return () => media.revert();
     },
@@ -116,11 +119,11 @@ export default function CollabProcedure() {
     <div
       id="steps"
       ref={rootRef}
-      className="font-urbanistr text-wlite pagpadding"
+      className="min-w-0 max-w-full font-urbanistr text-wlite pagpadding"
     >
       <section
         ref={sceneRef}
-        className="flex min-h-screen flex-col  md:min-h-[720px]  "
+        className="flex min-h-screen min-w-0 max-w-full flex-col md:min-h-[720px]"
       >
         <div className="max-w-5xl">
           <p className="mb-4 text-sm uppercase tracking-wide text-graytext md:text-base">
@@ -136,11 +139,11 @@ export default function CollabProcedure() {
 
         <div
           ref={viewportRef}
-          className="mt-12 md:mt-32 xl:mt-16 2xl:mt-32   md:h-[64vh] md:max-h-[600px] md:min-h-[440px] "
+          className="collab-procedure-viewport mt-12 w-full min-w-0 max-w-full md:mt-32 xl:mt-16 2xl:mt-32  md:h-[80vh] md:max-h-[650px] md:min-h-[440px]"
         >
           <div
             ref={trackRef}
-            className="relative flex flex-col gap-10 md:h-full md:w-max md:flex-row md:items-start md:gap-0"
+            className="collab-procedure-track relative flex flex-col gap-10 md:h-full md:w-max md:flex-row md:items-start md:gap-0"
           >
             {connectors && (
               <svg
@@ -166,18 +169,22 @@ export default function CollabProcedure() {
             {collab.steps.map((step, index) => (
               <article
                 key={step.id}
-                className={`flex w-full items-start gap-4 md:w-[calc(100vw_-_114px)] md:gap-[53px] xl:gap-4 2xl:gap-[53px] md:-mr-[31vw]  2xl:w-[1586px] 2xl:-mr-[528px] ${
-                  index % 2 === 1 ? "md:mt-[30vh] " : ""
+                className={`collab-procedure-card flex w-full items-start gap-4 md:w-[calc(100vw_-_114px)] md:gap-[53px] xl:gap-4 2xl:gap-[53px] md:-mr-[31vw]  2xl:w-[1586px] 2xl:-mr-[528px]  ${
+                  index % 2 === 1
+                    ? "md:mt-[30vh] lg:mt-[35vh] xl:mt-[32vh] 2xl:mt-[30vh]"
+                    : ""
                 }`}
               >
-                <span className="shrink-0 pt-2  xl:pt-10 2xl:pt-4 font-akira text-3xl md:w-[105px] md:text-[60px] md:leading-none ">
+                <span
+                  className={`shrink-0  pt-2  ${index === 2 ? "lg:pt-10 2xl:pt-10" : index === 3 ? "lg:pt-10 2xl:pt-6" : index === 1 ? "lg:pt-4 2xl:pt-3" : ""} font-akira text-3xl md:w-[105px] md:text-[60px] md:leading-none`}
+                >
                   {step.id}
                 </span>
                 <div
                   ref={(element) => {
                     panelRefs.current[index] = element;
                   }}
-                  className="relative z-10 min-w-0 flex-1 border border-graytext/70 bg-diphblack p-4 md:w-[calc(100vw_-_272px)] md:flex-none md:p-6 2xl:w-[1428px]"
+                  className="collab-procedure-panel relative z-10 min-w-0 flex-1 border border-graytext/70 bg-diphblack p-4 md:w-[calc(100vw_-_272px)] md:flex-none md:p-6 2xl:w-[1428px]"
                 >
                   <h3 className="mb-4 text-lg md:text-2xl">{step.h3}</h3>
                   <div className="mb-4 h-px w-full bg-graytext/70" />
@@ -192,7 +199,7 @@ export default function CollabProcedure() {
             ))}
             <div
               aria-hidden="true"
-              className="hidden shrink-0 md:block md:w-[31vw] 2xl:w-[528px]"
+              className="collab-procedure-end-spacer hidden shrink-0 md:block md:w-[31vw] 2xl:w-[528px]"
             />
           </div>
         </div>

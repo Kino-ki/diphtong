@@ -87,7 +87,7 @@ export const metadata: Metadata = {
     "Montreal",
   ],
   icons: {
-    icon: "/images/bgdragon.svg",
+    icon: "/images/brushcirc.png",
   },
   openGraph: {
     title: "Home | Diphtong Web",
@@ -98,7 +98,7 @@ export const metadata: Metadata = {
     siteName: "Diphtong Web",
     images: [
       {
-        url: "https://diphtong.ca/images/bgdragon.svg",
+        url: "https://diphtong.ca/images/brushcirc.png",
         width: 1000,
         height: 1000,
         alt: "diphtong web opengraph photo",
@@ -129,7 +129,7 @@ export default function RootLayout({
             </main>
             <footer className="">
               <NewFooter />
-              </footer>
+            </footer>
           </SmoothWrapper>
         </LanguageProvider>
       </body>

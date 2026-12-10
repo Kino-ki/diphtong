@@ -66,3 +66,40 @@ select:-webkit-autofill:focus {
     @apply px-8 md:px-[32px] 2xl:px-[66px] py-12 md:py-20 2xl:py-[105px];
   }
 }
+
+@media (min-width: 768px) and (pointer: coarse) {
+  .collab-procedure-viewport {
+    height: auto;
+    max-height: none;
+    min-height: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    touch-action: pan-x pan-y;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .collab-procedure-track {
+    width: max-content;
+  }
+
+  .collab-procedure-card {
+    width: calc(100vw - 140px);
+    margin-right: 16px;
+  }
+
+  .collab-procedure-panel {
+    width: calc(100vw - 298px);
+  }
+
+  .collab-procedure-end-spacer {
+    width: 76px;
+  }
+}
+
+@media (min-width: 768px) and (hover: hover) and (pointer: fine) {
+  .collab-procedure-viewport {
+    overflow: hidden;
+  }
+}

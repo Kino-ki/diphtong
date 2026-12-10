@@ -12,7 +12,7 @@ export const dictionaries = {
 
       services: {
         eyebrow: "Your starting point / How we help",
-        h2: "Web development support for agencies",
+        h2: "Web development support\nfor agencies",
         h2content:
           "We take care of the web development for your clients’ projects, stepping in wherever your agency needs a trusted specialist. Work with us behind the scenes under your brand, or introduce us as your web partner.",
         servarray: [
@@ -127,7 +127,7 @@ export const dictionaries = {
           "The right time to bring in extra support depends on your agency’s specialty.",
         cases: [
           {
-            h3: "Design, branding, marketing, and communications agencies",
+            h3: "Design, marketing, and communications agencies",
             need: "You have set the visual direction, approved a design, or scoped a web project for your client.",
             content:
               "We design the UX/UI and build a responsive website from your brief, designs, and supplied content.",
@@ -538,12 +538,11 @@ export const dictionaries = {
       },
     },
     footer: {
-      privacy : {
-        h2:"Privacy Policy",
-        href: "/privacypolicy"
-      } ,
-      rights : 'all rights reverved 2026'
-
+      privacy: {
+        h2: "Privacy Policy",
+        href: "/privacypolicy",
+      },
+      rights: "all rights reverved 2026",
     },
     navbar: {
       collab: "collboration",
@@ -570,7 +569,7 @@ export const dictionaries = {
 
       services: {
         eyebrow: "Votre point de départ / Nos interventions",
-        h2: "Pour les agences qui ont un volet web à livrer",
+        h2: "Pour les agences\nqui ont un volet web à livrer",
         h2content:
           "Nous prenons en charge le volet web des mandats de vos clients, à l’étape où votre agence a besoin d’un renfort spécialisé.",
         servarray: [
@@ -578,19 +577,19 @@ export const dictionaries = {
             id: "01",
             h3: "Une maquette validée",
             content:
-              "À transformer en site responsive, sans perdre la direction visuelle.",
+              "Nous la transformons en site web, fidèle à votre direction visuelle et adapté aux écrans de vos clients.",
           },
           {
             id: "02",
-            h3: "Un nouveau site",
+            h3: "Un nouveau site à concevoir",
             content:
-              "À concevoir, des premiers wireframes au développement responsive.",
+              "Des premiers wireframes au développement web, nous bâtissons un site prêt à accueillir les visiteurs de votre client.",
           },
           {
             id: "03",
-            h3: "Un site en ligne",
+            h3: "Un site existant à améliorer",
             content:
-              "À tester et corriger, ou à faire évoluer avec de nouvelles fonctionnalités.",
+              "Nous testons, corrigeons les problèmes et ajoutons des fonctionnalités pour soutenir la croissance de l’entreprise cliente.",
           },
         ],
         closing: "Votre mandat ressemble à l’un de ces cas ? Parlons-en.",
@@ -683,7 +682,7 @@ export const dictionaries = {
           "Selon votre spécialité, le besoin de renfort ne se présente pas à la même étape.",
         cases: [
           {
-            h3: "Agences de design, branding, marketing et communication",
+            h3: "Agences de design, marketing et communication",
             need: "Vous avez défini la direction visuelle, validé une maquette ou cadré un projet web pour votre client.",
             content:
               "Nous concevons l’UX/UI et réalisons le site responsive à partir de votre brief, de vos maquettes et des contenus fournis.",
@@ -1100,12 +1099,11 @@ export const dictionaries = {
       },
     },
     footer: {
-      privacy : {
-        h2:"Politiques de confidentialité",
-        href: "/privacypolicy"
-      } ,
-      rights : 'tous droits réservés 2026'
-
+      privacy: {
+        h2: "Politiques de confidentialité",
+        href: "/privacypolicy",
+      },
+      rights: "tous droits réservés 2026",
     },
     navbar: {
       collab: "collboration",

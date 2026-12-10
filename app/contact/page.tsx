@@ -79,13 +79,13 @@ export default function Contact() {
           </div>
         </div>
 
-        <div className="flex flex-col md:gap-20 2xl:gap-0  lg:w-[50%] ml-auto lg:items-end overflow-y-auto  ">
-          <div className=" lg:w-full h-[80svh]  flex flex-col md:mt-20">
+        <div className="flex flex-col gap-6 md:gap-8 lg:gap-0 lg:w-[50%] ml-auto lg:items-end">
+          <div className="w-full flex flex-col justify-center md:mt-20 lg:mt-0 lg:py-20">
             <ContactForm lang={language} />
           </div>
 
           {/* ----------------------------contact info------------------- */}
-          <div className="flex md:flex-row flex-col text-center md:text-start   gap-10 mx-auto text-wlite  md:py-20 pb-10 endtrigger">
+          <div className="flex md:flex-row flex-col text-center md:text-start gap-10 mx-auto text-wlite pt-10 md:pb-10 pb-10 endtrigger">
             <div className="flex flex-col justify-between  gap-5 md:w-1/2 ">
               <h2 className="font font-menlob text-2xl 2xl:text-3xl">
                 {contact.contactInfo}

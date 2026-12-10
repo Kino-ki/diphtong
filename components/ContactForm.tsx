@@ -1,7 +1,7 @@
 "use client";
 
 import { useForm } from "react-hook-form";
-import spinIcon from "@/public/images/spinner.gif";
+import spinIcon from "@/public/images/brushcirc-rotating.gif";
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import { sendEmail } from "@/app/utils/send-email";
@@ -47,14 +47,15 @@ export default function ContactForm({ lang }: ContactFormProps) {
   }, [isSent, lang]);
 
   return (
-    <div className="w-full h-full font-urbanistr text-start text-xl flex flex-col justify-center  ">
+    <div className="w-full font-urbanistr text-start text-xl">
       <form
-        className="flex flex-col w gap-[5vh] h-full "
+        className="flex w-full flex-col gap-8 md:gap-10"
         onSubmit={handleSubmit(onSubmit)}
         action=""
+        noValidate
       >
-        <div className="flex justify-between h-[15%] ">
-          <div className="flex flex-col justify-between  w-1/2 mr-4  ">
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-5">
+          <div className="flex flex-col gap-2">
             {lang === "EN" ? (
               <label className="md:text-lg text-sm" htmlFor="name">
                 name <span className="text-base">*</span>
@@ -75,38 +76,51 @@ export default function ContactForm({ lang }: ContactFormProps) {
               id="name"
               name="name"
               type="text"
-              className="bg-diphblack text-white h-1/3 w-full focus:outline-none autofill:bg-transparent flex flex-col justify-end  border-gray-400 border-b"
+              className="h-12 w-full border-b border-gray-400 bg-diphblack text-white focus:outline-none autofill:bg-transparent"
             />
-            <div className="h-5">
+            <div className="min-h-5">
               {errors?.name && (
                 <p className="text-red-500 text-sm">{errors?.name?.message}</p>
               )}
             </div>
           </div>
-          <div className="flex flex-col justify-between w-1/2   ">
+          <div className="flex flex-col gap-2">
             {lang === "EN" ? (
               <label className="md:text-lg text-sm" htmlFor="email">
                 email <span className=" lg:text-base">*</span>
               </label>
             ) : (
-              <label className="md:text-lg text-sm" htmlFor="name">
+              <label className="md:text-lg text-sm" htmlFor="email">
                 email <span className=" lg:text-base">*</span>
               </label>
             )}
             <input
               {...register("email", {
-                required: "This field is required",
-                pattern: {
-                  value: /\./,
-                  message: "character . is missing",
+                required:
+                  lang === "EN"
+                    ? "This field is required"
+                    : "Ce champ est obligatoire",
+                validate: (value) => {
+                  if (!value.includes("@")) {
+                    return lang === "EN"
+                      ? "The @ symbol is missing."
+                      : "Le caractère @ est manquant.";
+                  }
+
+                  return (
+                    /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value) ||
+                    (lang === "EN"
+                      ? "Enter a valid email address."
+                      : "Entrez une adresse courriel valide.")
+                  );
                 },
               })}
               id="email"
               name="email"
               type="email"
-              className="bg-diphblack focus:outline-none text-white  h-1/3 w-full border-gray-400 border-b"
+              className="h-12 w-full border-b border-gray-400 bg-diphblack text-white focus:outline-none"
             />
-            <div className="h-5">
+            <div className="min-h-5">
               {errors?.email && (
                 <p className="text-red-500 text-sm">{errors?.email?.message}</p>
               )}
@@ -114,7 +128,7 @@ export default function ContactForm({ lang }: ContactFormProps) {
           </div>
         </div>
 
-        <div className="flex flex-col justify-between border-gray-400 border-b  h-[10%]  ">
+        <div className="flex flex-col gap-2 border-b border-gray-400">
           {lang === "EN" ? (
             <label htmlFor="website" className="md:text-lg text-sm">
               website <span className="text-xs lg:text-base">(optional)</span>
@@ -129,13 +143,13 @@ export default function ContactForm({ lang }: ContactFormProps) {
             id="website"
             name="website"
             type="text"
-            className="bg-diphblack text-white focus:outline-none h-1/3"
+            className="h-12 w-full bg-diphblack text-white focus:outline-none"
           />
           {errors?.website && (
             <p className="text-red-600 text-sm">{errors?.website?.message}</p>
           )}
         </div>
-        <div className="flex flex-col gap-5 h-[30%]">
+        <div className="flex flex-col gap-4">
           {lang === "EN" ? (
             <label htmlFor="content" className="md:text-lg text-sm">
               let's talk <span className=" lg:text-base">*</span>
@@ -155,15 +169,18 @@ export default function ContactForm({ lang }: ContactFormProps) {
             })}
             id="content"
             name="content"
-            className="bg-diphblack text-white focus:outline-none h-2/3  border-gray-400 border-b"
+            className="min-h-40 w-full resize-y border-b border-gray-400 bg-diphblack text-white focus:outline-none md:min-h-52"
           />
-          <div className="h-5">
+          <div className="min-h-5">
             {errors?.content && (
               <p className="text-red-500 text-sm">{errors?.content?.message}</p>
             )}
           </div>
-          <p className="lg:text-base text-xs">
-            * {lang === "EN" ? "required" : "champ obligatoire"}{" "}
+          <div className="flex flex-col gap-2">
+            <p className="text-xs lg:text-base">
+              * {lang === "EN" ? "required" : "champ obligatoire"}
+            </p>
+
             <p className="text-sm text-wlite/75">
               {lang === "EN" ? (
                 <>
@@ -191,24 +208,26 @@ export default function ContactForm({ lang }: ContactFormProps) {
                 </>
               )}
             </p>
-          </p>
+          </div>
         </div>
-        <div className="mx-auto flex flex-col gap-5  pt-5 md:pt-0">
+        <div className="mx-auto flex flex-col items-center gap-4 pt-2">
           {isSent !== 0 && (
-            <div className="h-10 flex justify-center">
-              <p className="   text-lg font-akira">{messageStatusText}</p>
+            <div className="flex min-h-6 justify-center">
+              <p className="  text-sm md:text-lg font-akira">
+                {messageStatusText}
+              </p>
             </div>
           )}
           <button
             type="submit"
-            className="bg-wlite text-diphblack p-5 font-akira text-2xl rounded-md hover:bg-white transition-colors ease-in-out duration-400 lg:w-52"
+            className="bg-wlite text-diphblack h-16 md:h-20 font-akira text-2xl rounded-md hover:bg-white transition-colors ease-in-out duration-400 w-32 md:w-52"
           >
             {isSubmitting ? (
               <div role="status" className="">
                 <Image
                   src={spinIcon}
-                  width={50}
-                  height={50}
+                  width={40}
+                  height={40}
                   alt="spinner"
                   className="mx-auto"
                 />

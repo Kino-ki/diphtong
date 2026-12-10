@@ -57,7 +57,10 @@ export default function HeroSection() {
 
       <div className="relative flex min-h-[100svh] flex-col justify-around px-4 md:px-[32px] lg:flex-row lg:justify-between 2xl:px-[66px] w-[100svw]   ">
         <section className="flex flex-col justify-center ">
-          <h1 className="w-fit font-akira text-8xl mix-blend-difference text-start  md:text-[160px] md:leading-[150px] 2xl:text-[200px] 2xl:leading-[200px] ">
+          <h1
+            data-speed="0.8"
+            className="w-fit font-akira text-8xl mix-blend-difference text-start  md:text-[160px] md:leading-[150px] 2xl:text-[200px] 2xl:leading-[200px] "
+          >
             Diph <br />
             tong
             <span className="ml-auto block w-4/5 text-end text-sm leading-none md:w-full md:text-lg 2xl:text-lg">

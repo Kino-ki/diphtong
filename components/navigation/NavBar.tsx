@@ -18,7 +18,7 @@ export default function NavBar() {
     <div
       id="navbar"
       key={pathname}
-      className={`fixed top-0 z-40 w-full  text-wlite px-5 2xl:pl-5 pr-3 text-[1.1rem]/5 font-menlor uppercase lg:flex hidden mix-blend-difference lg:justify-between   tracking-[0.25rem]`}
+      className={`fixed top-0 z-40 w-full  text-wlite px-5 2xl:pl-5 pr-3 2xl:text-[1.1rem]/5 font-menlor uppercase lg:flex hidden mix-blend-difference lg:justify-between   tracking-[0.25rem]`}
     >
       <Link href="/home" className="mix-blend-difference">
         <Image src={logo} width={55} height={60} alt="diphtong logo" />

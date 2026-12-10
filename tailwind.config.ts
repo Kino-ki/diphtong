@@ -27,7 +27,6 @@ export default {
       },
       backgroundImage: {
         cclprojbg: "url(/images/projectsPage/cclbg.svg)",
-        homebrush: "url(/images/backgrounds/homebrush.png) ",
         collabbrush: "url(/images/backgrounds/collabHero.png) ",
         slideone: "url(/images/backgrounds/heroslideone.svg) ",
         slidetwopic: "url(/images/backgrounds/heroslidetwo.svg) ",

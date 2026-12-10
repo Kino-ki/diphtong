@@ -52,16 +52,16 @@ export default function ReachOutSection() {
           ref={titreRef}
           className="flex flex-col gap-2 lg:pb-20 lg:h-fit lg:w-1/2 lg:self-start lg:gap-0 "
         >
-          <p className="md:text-lg lg:text-base xl:text-lg uppercase font-urbanistmed">
+          <p className="md:text-lg lg:text-base  uppercase font-urbanistmed">
             {reachout.cta}
           </p>
-          <p className="font-akira text-6xl md:text-9xl  lg:text-8xl 2xl:text-9xl">
+          <p className="font-akira text-6xl md:text-9xl  lg:text-8xl ">
             Diph <br /> tong
           </p>
           <h2 className="  flex  md:w-[80%]  lg:mt-3 font-akira lg:text-sm xl:text-base text-start ">
             {reachout.h2}
           </h2>
-          <p className="lg:py-10 text-sm md:text-lg lg:text-base xl:text-lg lg:w-[80%] ">
+          <p className="lg:py-8 text-sm md:text-lg lg:text-base  lg:w-[60%] ">
             {" "}
             {reachout.content}{" "}
           </p>

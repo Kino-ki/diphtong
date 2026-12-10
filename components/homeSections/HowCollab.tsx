@@ -25,7 +25,7 @@ export default function HowCollab() {
         {collab.steps.map((step) => (
           <div
             key={step.h3}
-            className="group grid grid-cols-1 gap-y-4 md:gap-y-4 border-y border-diphblack/25 md:border-wlite/25  pt-6 pb-5 md:pb-7 md:grid-cols-[minmax(0,2fr)_minmax(0,2fr)] md:gap-x-12 px-4 lg:px-12 md:pt-11 md:bg-diphblack bg-wlite text-diphblack md:text-wlite"
+            className="group grid grid-cols-1 gap-y-4 md:gap-y-4 border-y border-diphblack/25 md:border-wlite/10  pt-6 pb-5 md:pb-7 md:grid-cols-[minmax(0,2fr)_minmax(0,2fr)] md:gap-x-12 px-4 lg:px-12 md:pt-11 md:bg-diphblack bg-wlite text-diphblack md:text-wlite"
           >
             <h3 className="font-akira text-lg md:text-3xl md:group-hover:translate-x-4 transition-transform duration-300 ease-out">
               {step.h3}

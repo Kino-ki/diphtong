@@ -196,15 +196,22 @@ export default function Projects() {
       pointerPositionRef.current = { x: event.clientX, y: event.clientY };
     };
     const syncHover = () => syncHoverRef.current();
+    const hoverScrollTrigger = triggerRef.current
+      ? ScrollTrigger.create({
+          trigger: triggerRef.current,
+          start: "top bottom",
+          end: "bottom top",
+          onUpdate: syncHover,
+        })
+      : null;
 
     window.addEventListener("mousemove", handleMouseMove, { passive: true });
     window.addEventListener("scroll", syncHover, { passive: true });
-    ScrollTrigger.addEventListener("update", syncHover);
 
     return () => {
       window.removeEventListener("mousemove", handleMouseMove);
       window.removeEventListener("scroll", syncHover);
-      ScrollTrigger.removeEventListener("update", syncHover);
+      hoverScrollTrigger?.kill();
     };
   }, []);
 

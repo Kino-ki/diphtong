@@ -17,7 +17,9 @@ import { useRouter } from "next/navigation";
 
 gsap.registerPlugin(ScrollTrigger);
 
-function getVerticalSide(event: ReactMouseEvent<HTMLElement>): "top" | "bottom" {
+function getVerticalSide(
+  event: ReactMouseEvent<HTMLElement>,
+): "top" | "bottom" {
   const sectionRect = event.currentTarget.getBoundingClientRect();
   const relatedTarget = event.relatedTarget;
 
@@ -395,7 +397,7 @@ export default function Projects() {
       <div className=" px-8 md:px-[32px] 2xl:px-[66px] flex justify-center lg:justify-start pt-8 xl:pt-10 pb-16 lg:pb-20 ">
         <Link
           href="/projects"
-          className="blackbtn hover:ring-1 hover:ring-[#525252] px-[24px] py-4 md:py-[30px] text-center font-urbanistr text-sm md:text-[16px] hover:shadow-md active:scale-95"
+          className="blackbtn shadow-md hover:ring-1 hover:ring-[#525252] px-[24px] py-4 md:py-[30px] text-center font-urbanistr text-sm md:text-[16px] hover:shadow-md active:scale-95"
         >
           <p className=" text-[#525252] "> {works.button} </p>
         </Link>

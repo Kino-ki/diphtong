@@ -139,11 +139,11 @@ export default function CollabProcedure() {
 
         <div
           ref={viewportRef}
-          className="collab-procedure-viewport mt-12 w-full min-w-0 max-w-full md:mt-32 xl:mt-16 2xl:mt-32  md:h-[80vh] md:max-h-[650px] md:min-h-[440px]"
+          className="collab-procedure-viewport mt-12 w-full min-w-0 max-w-full md:mt-32 xl:-mx-[32px] xl:mt-16 xl:w-[calc(100%+64px)] xl:max-w-none 2xl:-mx-[66px] 2xl:mt-32 2xl:w-[calc(100%+132px)] md:h-[80vh] md:max-h-[650px] md:min-h-[440px]"
         >
           <div
             ref={trackRef}
-            className="collab-procedure-track relative flex flex-col gap-10 md:h-full md:w-max md:flex-row md:items-start md:gap-0"
+            className="collab-procedure-track relative flex flex-col gap-10 md:h-full md:w-max md:flex-row md:items-start md:gap-0 xl:px-[32px] 2xl:px-[66px]"
           >
             {connectors && (
               <svg
@@ -188,7 +188,7 @@ export default function CollabProcedure() {
                 >
                   <h3 className="mb-4 text-lg md:text-2xl">{step.h3}</h3>
                   <div className="mb-4 h-px w-full bg-graytext/70" />
-                  <p className="mb-3 text-xs uppercase leading-relaxed text-graytext md:text-sm">
+                  <p className="mb-3 text-xs uppercase leading-relaxed text-wlite/75  md:text-sm">
                     {step.outcome}
                   </p>
                   <p className="text-sm leading-relaxed md:text-base 2xl:text-lg">

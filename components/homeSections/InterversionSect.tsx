@@ -78,6 +78,7 @@ export default function InterversionSect() {
         type: "lines",
         mask: "lines",
         autoSplit: true,
+        reduceWhiteSpace: false,
         onSplit: (self) => {
           if (hasPlayed) {
             gsap.set(self.lines, { yPercent: 0, clearProps: "transform" });
@@ -103,9 +104,9 @@ export default function InterversionSect() {
             })
             .to(self.lines, {
               yPercent: 0,
-              duration: 0.7,
+              duration: 0.8,
               stagger: 0.14,
-              ease: "power3.out",
+              ease: "power1.out",
               clearProps: "transform",
             });
         },
@@ -137,10 +138,9 @@ export default function InterversionSect() {
         <p
           key={services.h2content}
           ref={h2ContentRef}
-          className="invisible md:font-akira font-urbanistmed text-4xl md:text-4xl text-[#6A6868] "
+          className="invisible whitespace-pre-line  font-urbanistmed text-4xl md:text-5xl/[3.8rem] text-[#6A6868] "
         >
-          {" "}
-          {services.h2content}{" "}
+          {services.h2content}
         </p>
       </section>
 
@@ -159,12 +159,10 @@ export default function InterversionSect() {
             >
               <div
                 aria-hidden="true"
-                className={`hidden md:flex justify-start text-3xl transition-colors ease-out duration-75 ${
-                  isHovered ? "text-diphblack" : "text-wlite"
-                }`}
+                className={`hidden md:flex justify-start text-3xl transition-colors ease-out duration-75 `}
               >
                 {" "}
-                &#9679;
+                {/* &#9679; */}
               </div>
               <div className="flex flex-wrap gap-x-1">
                 <p
@@ -192,7 +190,7 @@ export default function InterversionSect() {
         </p>
         <Link
           href="/contact"
-          className="blackbtn hover:ring-1 hover:ring-[#525252] md:px-[24px] py-4 md:py-[30px] text-center font-urbanistr text-sm md:text-[16px] hover:shadow-md active:scale-95"
+          className="blackbtn hover:ring-1 shadow-md hover:ring-[#525252] md:px-[24px] py-4 md:py-[30px] text-center font-urbanistr text-sm md:text-[16px] hover:shadow-md active:scale-95"
         >
           <p className=" text-[#525252] "> {services.button} </p>
         </Link>

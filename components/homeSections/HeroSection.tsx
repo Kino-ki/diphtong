@@ -69,7 +69,7 @@ export default function HeroSection() {
           </h1>
         </section>
         <section className="flex flex-col gap-8 text-start font-urbanistr md:text-end lg:min-h-[100svh] lg:justify-end 2xl:gap-[52px] md:pb-20 2xl:pb-[105px]  ">
-          <div className="flex flex-col gap-3 lg:w-4/5 2xl:w-4/5 lg:ml-auto bg-diphblack/40 lg:bg-diphblack/60 -mx-6 px-6">
+          <div className="flex flex-col gap-3 lg:w-4/5 2xl:w-4/5 lg:ml-auto bg-gradient-to-br from-transparent from-20% to-diphblack to-80% -mx-6 px-6">
             <p className="font-urbanistl text-base md:text-2xl lg:text-[22px] xl:text-2xl">
               {hero.textone}{" "}
             </p>

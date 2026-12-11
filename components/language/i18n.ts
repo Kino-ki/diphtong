@@ -14,7 +14,7 @@ export const dictionaries = {
         eyebrow: "Your starting point / How we help",
         h2: "Web development support\nfor agencies",
         h2content:
-          "We take care of the web development for your clients’ projects, stepping in wherever your agency needs a trusted specialist. Work with us behind the scenes under your brand, or introduce us as your web partner.",
+          "We take care of the web development for your clients’ projects, stepping in wherever your agency needs a trusted specialist.\nWork with us behind the scenes under your brand, or introduce us as your web partner.",
         servarray: [
           {
             id: "01",

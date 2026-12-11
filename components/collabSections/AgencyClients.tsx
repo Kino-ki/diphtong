@@ -25,7 +25,7 @@ export default function AgencyClients() {
               key={index}
               className={`pt-5 pb-2 xl:pb-5 lg:pt-7  2xl:px-20 group  2xl:py-6  xl:mt-1 2xl:mt-0 ${index % 2 === 0 ? "xl:mr-5 " : "2xl:-ml-1"} `}
             >
-              <div className="mb-5 flex items-start gap-4 md:mb-5 group-hover:translate-x-4 transition-all ease-in-out duration-150">
+              <div className="mb-5 flex items-start gap-4 md:mb-5 group-hover:-translate-x-4  transition-all ease-in-out duration-150">
                 <h3 className="font-akira text-lg leading-snug md:text-2xl lg:text-xl 2xl:text-2xl lg:underline w-4/5">
                   {agencyCase.h3}
                 </h3>

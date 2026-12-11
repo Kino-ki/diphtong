@@ -106,7 +106,7 @@ export default function InterversionSect() {
               yPercent: 0,
               duration: 0.8,
               stagger: 0.14,
-              ease: "power1.out",
+              ease: "power2.out",
               clearProps: "transform",
             });
         },

@@ -13,7 +13,7 @@ export default function NewFooter() {
   const footer = dictionary.footer;
 
   return (
-    <div className="lg:h-[25svh] bg-wlite  grid grid-cols-[3fr_3fr] md:grid-cols-3 text-diphblack font font-urbanistr py-4 md:py-10 2xl:px-[66px] px-8 md:px-[32px] border-t-2 border-diphblack">
+    <div className="lg:h-[25svh] bg-wlite grid grid-cols-[3fr_3fr] md:grid-cols-3 text-diphblack font font-urbanistr py-4 md:py-10 2xl:px-[66px] px-8 md:px-[32px] border-t-2 border-diphblack">
       <section className="hidden md:flex flex-col justify-between">
         <Link
           href={"https://www.linkedin.com/company/146990880"}

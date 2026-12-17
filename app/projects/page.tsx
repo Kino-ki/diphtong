@@ -10,6 +10,7 @@ import Esther from "@/components/projectSection/esther";
 
 import Plt from "@/components/projectSection/plt";
 import Ccl from "@/components/projectSection/ccl";
+import MoreToCome from "@/components/projectSection/moretocome";
 
 export default function ProjectsPage() {
   useEffect(() => {
@@ -49,32 +50,34 @@ export default function ProjectsPage() {
 
       <section
         id="analogizing"
-        data-speed="1"
-        className=" outer relative min-h-[120svh] overflow-hidden pt-[10svh] -mb-[10svh] "
+        className=" outer relative min-h-[110svh] overflow-hidden pt-[11svh]  "
       >
-        <div data-speed="0.5" className="h-full  inner">
+        <div data-speed="0.4" className="h-full  inner">
           <Analogizing />
         </div>
       </section>
-      {/*  --------------------------------BEANCES----------------------------- */}
-      <section
-        id="beances"
-        data-speed="1"
-        className="outer relative min-h-[120svh]  overflow-hidden pt-[10svh] -mb-[10svh] lg:pt-0 lg:-mb-0"
-      >
-        <div data-speed="0.5" className="inner h-full">
-          <BeancesProject />
-        </div>
-      </section>
-
       {/* ------------------------esther ----------------------------------- */}
       <section
         id="esther_portfolio"
-        className=" outer min-h-[120svh] overflow-hidden bg-auto lg:bg-black  md:pt-[10svh] -mb-[10svh] lg:pt-0 lg:-mb-0"
-        data-speed="1"
+        className=" outer min-h-[100svh] overflow-hidden bg-auto lg:bg-black   "
       >
-        <div data-speed="0.5" className=" min-h-[120svh] inner">
+        <div data-speed="0.4" className=" min-h-[100svh] inner">
           <Esther />
+        </div>
+      </section>
+      {/*  --------------------------------BEANCES----------------------------- */}
+      {/* Reserve the 63svh end offset of the 110svh inner at speed 0.4. */}
+      <section
+        id="beances"
+        className="outer relative  h-[110svh] overflow-hidden bg-[#E5E5E5]"
+      >
+        <div data-speed="0.4" className="inner h-[110svh] ">
+          <BeancesProject />
+        </div>
+      </section>
+      <section className="outer relative  h-[110svh] overflow-hidden pt-[10svh] ">
+        <div data-speed="0.4">
+          <MoreToCome />
         </div>
       </section>
     </div>

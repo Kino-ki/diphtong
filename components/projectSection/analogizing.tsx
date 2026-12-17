@@ -17,7 +17,7 @@ export default function Analogizing() {
   } = dictionary;
 
   return (
-    <div className="min-h-[120svh] bg-[#E5E5E5]  font-urbanistr flex flex-col lg:flex-row text-diphblack">
+    <div className="min-h-[110svh] bg-[#E5E5E5]  font-urbanistr flex flex-col lg:flex-row text-diphblack">
       <div className="flex flex-col justify-center gap-4 lg:justify-evenly h-[70%] md:h-2/3 lg:h-full lg:w-2/3  p-5 md:p-12 2xl:p-20 lg:pt-20 ">
         <div className="  flex justify-center lg:justify-start items-end md:items-center h-full lg:h-auto">
           <h1 className="text-6xl md:text-8xl text-black font-urbanistr ">
@@ -36,7 +36,7 @@ export default function Analogizing() {
           </p>
         </div>
       </div>
-      <div className=" lg:w-1/2 bg-bganalogf bg-left-bottom bg-auto h-[20svh] md:h-[50svh] lg:min-h-[120svh]   lg:mx-auto flex flex-col pt-4 md:pt-0 md:justify-center items-center">
+      <div className=" lg:w-1/2 bg-bganalogf bg-left-bottom bg-auto h-[20svh] md:h-[50svh] lg:min-h-[110svh]   lg:mx-auto flex flex-col pt-4 md:pt-0 md:justify-center items-center">
         <div
           onMouseEnter={() => setIsHovered(true)}
           onMouseLeave={() => setIsHovered(false)}

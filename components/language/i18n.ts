@@ -132,17 +132,18 @@ export const dictionaries = {
             content:
               "We design the UX/UI and build a responsive website from your brief, designs, and supplied content.",
           },
-          {
-            h3: "SEO agencies",
-            need: "Your technical recommendations are ready, but the website implementation is still outstanding.",
-            content:
-              "Your team leads SEO strategy. We implement the agreed website changes and check that they work properly and meet quality standards.",
-          },
+
           {
             h3: "Web and digital agencies",
             need: "Your team needs extra production support for a specific project.",
             content:
               "We implement designs, develop pages and features, and QA the agreed scope.",
+          },
+          {
+            h3: "SEO agencies",
+            need: "Your technical recommendations are ready, but the website implementation is still outstanding.",
+            content:
+              "Your team leads SEO strategy. We implement the agreed website changes and check that they work properly and meet quality standards.",
           },
           {
             h3: "Existing websites",
@@ -687,17 +688,18 @@ export const dictionaries = {
             content:
               "Nous concevons l’UX/UI et réalisons le site responsive à partir de votre brief, de vos maquettes et des contenus fournis.",
           },
-          {
-            h3: "Agences SEO",
-            need: "Vos recommandations techniques sont prêtes, mais leur mise en œuvre reste à faire.",
-            content:
-              "Votre équipe pilote la stratégie SEO; nous réalisons les changements web convenus et en vérifions le fonctionnement et la qualité.",
-          },
+
           {
             h3: "Agences web et numériques",
             need: "Votre équipe a besoin d’un renfort de production sur un mandat précis.",
             content:
               "Nous intégrons les maquettes, développons des pages ou fonctionnalités et effectuons le QA du périmètre convenu.",
+          },
+          {
+            h3: "Agences SEO",
+            need: "Vos recommandations techniques sont prêtes, mais leur mise en œuvre reste à faire.",
+            content:
+              "Votre équipe pilote la stratégie SEO; nous réalisons les changements web convenus et en vérifions le fonctionnement et la qualité.",
           },
           {
             h3: "Sites déjà en ligne",

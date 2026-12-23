@@ -67,6 +67,27 @@ select:-webkit-autofill:focus {
   }
 }
 
+@keyframes consent-banner-enter {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.consent-banner {
+  animation: consent-banner-enter 1s cubic-bezier(0.22, 1, 0.36, 1) 2s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .consent-banner {
+    animation: none;
+  }
+}
+
 @media (min-width: 768px) and (pointer: coarse) {
   .collab-procedure-viewport {
     height: auto;

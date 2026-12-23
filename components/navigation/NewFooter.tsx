@@ -6,9 +6,11 @@ import linkedin from "@/public/images/ICONS/linkedin.png";
 import mail from "@/public/images/ICONS/mail.png";
 import Image from "next/image";
 import Link from "next/link";
+import { useConsent } from "../consent/ConsentProvider";
 
 export default function NewFooter() {
-  const { dictionary } = useLanguage();
+  const { dictionary, language } = useLanguage();
+  const { openPreferences } = useConsent();
 
   const footer = dictionary.footer;
 
@@ -29,6 +31,16 @@ export default function NewFooter() {
           >
             {footer.privacy.h2}
           </Link>
+          <span> &nbsp;|&nbsp; </span>
+          <button
+            type="button"
+            onClick={openPreferences}
+            className="text-left hover:underline hover:text-diphblack"
+          >
+            {language === "FR"
+              ? "Préférences de confidentialité"
+              : "Privacy preferences"}
+          </button>
         </div>
       </section>
       <section className="hidden md:flex flex-col justify-end items-center">
@@ -70,6 +82,15 @@ export default function NewFooter() {
             {footer.privacy.h2}
           </Link>
         </div>
+        <button
+          type="button"
+          onClick={openPreferences}
+          className="text-right text-xs text-graytext hover:underline"
+        >
+          {language === "FR"
+            ? "Préférences de confidentialité"
+            : "Privacy preferences"}
+        </button>
       </section>
     </div>
   );

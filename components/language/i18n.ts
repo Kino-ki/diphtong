@@ -503,39 +503,9 @@ export const dictionaries = {
         ],
         href: "https://www.estherlhuillery.com/",
       },
-      collavoratives: {
-        h1: "Collaborations",
-        id: "collaborations",
 
-        projects: [
-          {
-            id: 0,
-            projectName: "Plein la tête - studio éclaté",
-            projectSubtitle: " studio éclaté",
-            services: ["Front-End development"],
-            projecDescription:
-              "Front-end development and motion design for a digital marketing agency based in Lévis, Québec.",
-            href: "https://pleinlatete.ca/",
-          },
-          {
-            id: 1,
-            projectName: "Chambre de commerce de Lotbinière",
-            services: ["Front-end integration: Wordpress/Elementor"],
-            projecDescription:
-              "Collaborated with the agency Plein la Tête to integrate the client’s custom design into a WordPress site using Elementor, ensuring responsive layouts and a faithful representation of the UI/UX for the Chambre de Commerce Lotbinière, Quebec.",
-            href: "https://cclotbiniere.com/",
-          },
-        ],
-      },
-      upcomingProjects: {
-        h1: "Upcoming Projects",
-        id: "upcoming",
-
-        projects: [
-          "Espace art nature",
-          "Christian Maria Brun Del Re Portfolio",
-          "Physiothérapie Hélène Morin",
-        ],
+      moretocome: {
+        h2: "more to come .",
       },
     },
     footer: {
@@ -1067,37 +1037,8 @@ export const dictionaries = {
         href: "https://www.estherlhuillery.com/",
       },
 
-      collavoratives: {
-        h1: "collaborations",
-        id: "collaborations",
-        projects: [
-          {
-            id: 0,
-            projectName: "Plein la tête - studio éclaté",
-            projectSubtitle: " studio éclaté",
-            services: ["Front-End development"],
-            projecDescription:
-              "Développement Front-End et motion design pour une agence de marketing digital basée à Lévis, Québec.",
-            href: "https://pleinlatete.ca/",
-          },
-          {
-            id: 1,
-            projectName: "Chambre de commerce de Lotbinière",
-            services: ["Intégration de maquette: Wordpress/Elementor"],
-            projecDescription:
-              "En collaboration avec l’agence Plein la Tête, intégration du design personnalisé du client dans un site WordPress utilisant Elementor, avec des mises en page responsives et une reproduction fidèle de l’UI/UX pour la Chambre de Commerce Lotbinière, Québec.",
-            href: "https://cclotbiniere.com/",
-          },
-        ],
-      },
-      upcomingProjects: {
-        h1: "À venir",
-        id: "upcoming",
-        projects: [
-          "Espace art nature",
-          "Christian Maria Brun Del Re Portfolio",
-          "Physiothérapie Hélène Morin",
-        ],
+      moretocome: {
+        h2: "À suivre .",
       },
     },
     footer: {

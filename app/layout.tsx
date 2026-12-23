@@ -5,7 +5,7 @@ import "./globals.css";
 import NavBar from "@/components/navigation/NavBar";
 import { LanguageProvider } from "../components/language/LangContext";
 import MobileNav from "@/components/navigation/MobileNav";
-import { Analytics } from "@vercel/analytics/next";
+import { ConsentProvider } from "@/components/consent/ConsentProvider";
 import NewFooter from "@/components/navigation/NewFooter";
 import SmoothWrapper from "@/components/SmoothWrapper";
 
@@ -118,6 +118,7 @@ export default function RootLayout({
         className={`${akiraExpanded.variable} ${menloRegular.variable} ${menloBold.variable} ${urbanistLight.variable} ${urbanistRegular.variable} ${urbanistMedium.variable} ${figtreeSemiBold.variable} ${figtreeLight.variable} ${inter.variable} bg-diphblack relative overflow-x-hidden`}
       >
         <LanguageProvider>
+          <ConsentProvider>
           <header className="">
             <NavBar />
             <MobileNav />
@@ -125,12 +126,12 @@ export default function RootLayout({
           <SmoothWrapper>
             <main className="text-wlite  ">
               {children}
-              <Analytics />
             </main>
             <footer className="">
               <NewFooter />
             </footer>
           </SmoothWrapper>
+          </ConsentProvider>
         </LanguageProvider>
       </body>
     </html>
